@@ -18,7 +18,7 @@ const dmSans = DM_Sans({
 export const metadata: Metadata = {
   title: "OanicAI - AI-Powered Data Labeling Platform",
   description: "AI Data Reinvented: Reward Based Labeling, Trusted Validation & NFT Datasets",
-  generator: "v0.app",
+  generator: "Ahmad",
   keywords: "AI, data labeling, blockchain, NFT datasets, machine learning",
   openGraph: {
     title: "OanicAI - AI-Powered Data Labeling Platform",
