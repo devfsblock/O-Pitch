@@ -34,10 +34,13 @@ export default function Home() {
     <PitchDeckProvider>
       <div className="min-h-screen bg-gradient-to-br from-gray-200 to-gray-150" >
         <NavigationHeader />
-        <SidebarNavigation />
+        {/* SidebarNavigation is hidden on mobile, visible on tablet and desktop */}
+        <div className="hidden md:block">
+          <SidebarNavigation />
+        </div>
         <Footer />
         <BottomNavigation />
-        <main className="main-content-with-sidebar sidebar-close transition-all duration-300 ease-in-out flex items-center justify-center"> {/* Centered main section */}
+        <main className="main-content-with-sidebar sidebar-close transition-all duration-300 ease-in-out flex items-center justify-center pt-12 sm:pt-24"> {/* Adjusted padding top for mobile screens */}
           <div className="max-w-5xl mx-auto px-4 pt-6">
             <VerticalSectionContainer>
               {/* Introduction */}
@@ -61,8 +64,7 @@ export default function Home() {
                       </div>
                       <h3 className="font-heading font-semibold text-xl text-oanic-dark mb-3">Learn-to-Earn Academy</h3>
                       <p className="text-oanic-gray text-sm leading-relaxed">
-                        Master AI data labeling through OanicAI Academy, get certified, and start earning $OANIC tokens
-                        from real AI projects. No experience required.
+                        Learn labeling, get certified, earn $OANIC.
                       </p>
                     </div>
 
@@ -74,8 +76,16 @@ export default function Home() {
                         BNB Greenfield Powered
                       </h3>
                       <p className="text-oanic-gray text-sm leading-relaxed">
-                        Decentralized storage with true data ownership, granular permission control, and up to 70% cost
-                        reduction compared to traditional cloud storage.
+                        Decentralized storage, full control, 70% cheaper.
+                      </p>
+                    </div>
+                    <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 border border-white/30 shadow-lg hover:shadow-xl transition-all hover:bg-white/70">
+                      <div className="w-12 h-12 bg-green-500/20 rounded-xl flex items-center justify-center mb-4 backdrop-blur-sm">
+                        <Zap className="h-6 w-6 text-green-500" />
+                      </div>
+                      <h3 className="font-heading font-semibold text-xl text-oanic-dark mb-3">AI-Augmented Labeling</h3>
+                      <p className="text-oanic-gray text-sm leading-relaxed">
+                        AI speeds labeling, humans ensure precision.
                       </p>
                     </div>
                     <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 border border-white/30 shadow-lg hover:shadow-xl transition-all hover:bg-white/70">
@@ -84,21 +94,12 @@ export default function Home() {
                       </div>
                       <h3 className="font-heading font-semibold text-xl text-oanic-dark mb-3">99.5% Accuracy</h3>
                       <p className="text-oanic-gray text-sm leading-relaxed">
-                        Multi-stage validation with consensus-driven quality control, AI anomaly detection, and
-                        continuous feedback loops ensure industry-leading accuracy.
+                        Multi-step checks deliver 99.5% accuracy.
+
                       </p>
                     </div>
 
-                    <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 border border-white/30 shadow-lg hover:shadow-xl transition-all hover:bg-white/70">
-                      <div className="w-12 h-12 bg-green-500/20 rounded-xl flex items-center justify-center mb-4 backdrop-blur-sm">
-                        <Zap className="h-6 w-6 text-green-500" />
-                      </div>
-                      <h3 className="font-heading font-semibold text-xl text-oanic-dark mb-3">AI-Augmented Labeling</h3>
-                      <p className="text-oanic-gray text-sm leading-relaxed">
-                        Smart pre-labeling and AI suggestions accelerate the process while human oversight ensures
-                        refined accuracy at every step.
-                      </p>
-                    </div>
+
 
                     <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 border border-white/30 shadow-lg hover:shadow-xl transition-all hover:bg-white/70">
                       <div className="w-12 h-12 bg-purple-500/20 rounded-xl flex items-center justify-center mb-4 backdrop-blur-sm">
@@ -108,8 +109,8 @@ export default function Home() {
                         NFT Dataset Marketplace
                       </h3>
                       <p className="text-oanic-gray text-sm leading-relaxed">
-                        Convert labeled datasets into NFTs with immutable provenance, authenticity verification, and new
-                        monetization opportunities for data creators.
+                        Turn datasets into authentic, monetized NFTs.
+
                       </p>
                     </div>
 
@@ -119,8 +120,7 @@ export default function Home() {
                       </div>
                       <h3 className="font-heading font-semibold text-xl text-oanic-dark mb-3">Global Talent Grid</h3>
                       <p className="text-oanic-gray text-sm leading-relaxed">
-                        AI-matching system pairs tasks with top-performers worldwide, delivering human precision with
-                        real-time availability and skill scoring.
+                        AI pairs tasks with top talent worldwide.
                       </p>
                     </div>
                   </div>
@@ -438,7 +438,7 @@ export default function Home() {
                 </div>
               </PitchSection> */}
 
-             {/* sectiondeck from oalogos */}
+              {/* sectiondeck from oalogos */}
             </VerticalSectionContainer>
           </div>
         </main>
