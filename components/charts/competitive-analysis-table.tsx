@@ -69,7 +69,7 @@ const competitorData = [
   },
   {
     feature: "Accuracy Rate",
-    oanic: "99.5%",
+    oanic: "98.7%",
     labelbox: "95%",
     scaleai: "97%",
     kotwel: "92%",
