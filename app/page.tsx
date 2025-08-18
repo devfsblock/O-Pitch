@@ -11,6 +11,7 @@ import { CompetitiveAnalysisTable } from "@/components/charts/competitive-analys
 import { RoadmapTimeline } from "@/components/charts/roadmap-timeline"
 import { MarketSegmentsPieChart } from "@/components/charts/market-segments-pie-chart"
 import { GeographicDistributionChart } from "@/components/charts/geographic-distribution-chart"
+import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, LineChart, Line } from "recharts"
 import {
   Shield,
   Zap,
@@ -19,14 +20,22 @@ import {
   Coins,
   Globe,
   Award,
+  Building2,
   Mail,
+  Layers,
+  ExternalLink,
   Linkedin,
   X,
   AlertTriangle,
-  CheckCircle,
-  Target,
   DollarSign,
-  Building2,
+  CheckCircle,
+  Brain,
+  Clock,
+  Target,
+  TrendingDown,
+  UserX,
+  Database,
+
 } from "lucide-react"
 
 export default function Home() {
@@ -46,15 +55,19 @@ export default function Home() {
               {/* Introduction */}
               <PitchSection>
                 <div className="backdrop-blur-xl bg-white/70 rounded-3xl p-8 border border-white/20 shadow-xl">
-                  <div className="text-center mb-8 sm:mb-12">
-                    <h1 className="font-heading font-bold text-3xl sm:text-4xl lg:text-5xl text-oanic-dark mb-4">
-                      Welcome to OanicAI
-                    </h1>
-                    <p className="text-lg sm:text-xl text-oanic-gray max-w-3xl mx-auto px-4">
-                      AI-Powered Data Labeling Platform with Reward Based Labeling, Trusted Validation & NFT Datasets
-                    </p>
-                  </div>
+                  <div className="flex flex-col items-center justify-center mb-8 sm:mb-12">
+                    <img src="/dextool_Rectangle.png" alt="OanicAI Logo" style={{ maxWidth: '12rem', width: '100%', height: 'auto', aspectRatio: '1 / 1', objectFit: 'contain' }} />
 
+                    <div className="text-center text-2xl sm:text-3xl font-semibold mb-4" style={{
+                      background: 'linear-gradient(90deg, #0ea5e9, #6366f1, #14b8a6)',
+                      WebkitBackgroundClip: 'text',
+                      WebkitTextFillColor: 'transparent',
+                      backgroundClip: 'text',
+                      color: 'transparent',
+                    }}>
+                      The Contributor Layer of AI
+                    </div>
+                  </div>
                   <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 mb-12">
 
 
@@ -136,15 +149,17 @@ export default function Home() {
 
               {/* Problem Statement */}
               <PitchSection className="items-start justify-start min-h-0">
-               <div className="backdrop-blur-xl bg-gradient-to-br from-oanic-primary/10 to-blue-500/10 rounded-3xl p-8 border border-white/30 shadow-xl">
+                <div className="backdrop-blur-xl bg-gradient-to-br from-oanic-primary/10 to-blue-500/10 rounded-3xl p-8 border border-white/30 shadow-xl">
                   <div className="text-center mb-12">
                     <h2 className="font-heading font-bold text-4xl text-oanic-dark mb-4">The Problem</h2>
                     <p className="text-xl text-oanic-gray max-w-3xl mx-auto">
-                      The $1.45B AI data labeling market faces critical challenges that limit AI development speed and
-                      quality
+                      The $1.45B AI data labeling market faces critical challenges that limit AI development speed and quality
+                      across all stakeholders
                     </p>
                   </div>
-                  <div className="grid md:grid-cols-2 gap-12">
+
+                  {/* Core Market Problems */}
+                  <div className="grid md:grid-cols-2 gap-12 mb-16">
                     <div className="space-y-8">
                       <div className="flex items-start gap-4">
                         <div className="w-12 h-12 bg-red-50/90 backdrop-blur-sm rounded-full flex items-center justify-center flex-shrink-0 border border-red-100/60">
@@ -153,8 +168,8 @@ export default function Home() {
                         <div>
                           <h3 className="font-heading font-semibold text-xl mb-3">Quality Inconsistency</h3>
                           <p className="text-oanic-gray">
-                            Traditional platforms achieve only 85-90% accuracy due to poor quality control and lack of
-                            proper incentives for labelers
+                            Traditional platforms achieve only 85-90% accuracy due to poor quality control and lack of proper
+                            incentives for labelers
                           </p>
                         </div>
                       </div>
@@ -165,8 +180,8 @@ export default function Home() {
                         <div>
                           <h3 className="font-heading font-semibold text-xl mb-3">High Costs & Slow Turnaround</h3>
                           <p className="text-oanic-gray">
-                            Enterprise clients pay $0.10-$2.00 per annotation with 2-4 week delivery times, creating
-                            bottlenecks in AI development cycles
+                            Enterprise clients pay $0.10-$2.00 per annotation with 2-4 week delivery times, creating bottlenecks in
+                            AI development cycles
                           </p>
                         </div>
                       </div>
@@ -177,8 +192,8 @@ export default function Home() {
                         <div>
                           <h3 className="font-heading font-semibold text-xl mb-3">Data Ownership Issues</h3>
                           <p className="text-oanic-gray">
-                            Centralized platforms control data with no transparency, limiting monetization opportunities
-                            and creating vendor lock-in
+                            Centralized platforms control data with no transparency, limiting monetization opportunities and
+                            creating vendor lock-in
                           </p>
                         </div>
                       </div>
@@ -209,72 +224,471 @@ export default function Home() {
                       </div>
                     </div>
                   </div>
+
+                  {/* Stakeholder-Specific Pain Points */}
+                  <div className="mb-8">
+                    <h3 className="font-heading font-semibold text-3xl text-center mb-12 text-oanic-dark">
+                      Stakeholder Pain Points
+                    </h3>
+
+                    {/* AI Companies & Enterprises */}
+                    <div className="grid md:grid-cols-2 gap-8 mb-12">
+                      <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-8 border border-white/40 shadow-lg">
+                        <div className="flex items-center gap-3 mb-6">
+                          <Building2 className="h-8 w-8 text-blue-600" />
+                          <h4 className="font-heading font-semibold text-2xl text-oanic-dark">AI Companies & Enterprises</h4>
+                        </div>
+                        <div className="space-y-4">
+                          <div className="flex items-start gap-3">
+                            <TrendingDown className="h-5 w-5 text-red-500 mt-1 flex-shrink-0" />
+                            <div>
+                              <p className="font-medium text-oanic-dark">Model Performance Degradation</p>
+                              <p className="text-sm text-oanic-gray">
+                                Poor labeling quality leads to biased, ineffective AI systems and reduced ROI
+                              </p>
+                            </div>
+                          </div>
+                          <div className="flex items-start gap-3">
+                            <Clock className="h-5 w-5 text-red-500 mt-1 flex-shrink-0" />
+                            <div>
+                              <p className="font-medium text-oanic-dark">Development Bottlenecks</p>
+                              <p className="text-sm text-oanic-gray">
+                                2-4 week labeling cycles delay product launches and competitive advantage
+                              </p>
+                            </div>
+                          </div>
+                          <div className="flex items-start gap-3">
+                            <Shield className="h-5 w-5 text-red-500 mt-1 flex-shrink-0" />
+                            <div>
+                              <p className="font-medium text-oanic-dark">Data Security Concerns</p>
+                              <p className="text-sm text-oanic-gray">
+                                Sensitive data exposure risks with centralized platforms and distributed workforce
+                              </p>
+                            </div>
+                          </div>
+                          <div className="flex items-start gap-3">
+                            <DollarSign className="h-5 w-5 text-red-500 mt-1 flex-shrink-0" />
+                            <div>
+                              <p className="font-medium text-oanic-dark">Escalating Costs</p>
+                              <p className="text-sm text-oanic-gray">
+                                Labor-intensive processes with 60-80% of AI project budgets spent on data preparation
+                              </p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+
+                      {/* Data Scientists & ML Engineers */}
+                      <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-8 border border-white/40 shadow-lg">
+                        <div className="flex items-center gap-3 mb-6">
+                          <Brain className="h-8 w-8 text-purple-600" />
+                          <h4 className="font-heading font-semibold text-2xl text-oanic-dark">Data Scientists & ML Engineers</h4>
+                        </div>
+                        <div className="space-y-4">
+                          <div className="flex items-start gap-3">
+                            <Target className="h-5 w-5 text-red-500 mt-1 flex-shrink-0" />
+                            <div>
+                              <p className="font-medium text-oanic-dark">Inconsistent Data Quality</p>
+                              <p className="text-sm text-oanic-gray">
+                                Lack of standardized frameworks creates dataset inconsistencies and model training issues
+                              </p>
+                            </div>
+                          </div>
+                          <div className="flex items-start gap-3">
+                            <Database className="h-5 w-5 text-red-500 mt-1 flex-shrink-0" />
+                            <div>
+                              <p className="font-medium text-oanic-dark">Limited Dataset Availability</p>
+                              <p className="text-sm text-oanic-gray">
+                                Scarcity of labeled data for domain-specific tasks and niche applications
+                              </p>
+                            </div>
+                          </div>
+                          <div className="flex items-start gap-3">
+                            <AlertTriangle className="h-5 w-5 text-red-500 mt-1 flex-shrink-0" />
+                            <div>
+                              <p className="font-medium text-oanic-dark">Annotation Bias & Ambiguity</p>
+                              <p className="text-sm text-oanic-gray">
+                                Personal views and unclear guidelines lead to inconsistent labeling across annotators
+                              </p>
+                            </div>
+                          </div>
+                          <div className="flex items-start gap-3">
+                            <Zap className="h-5 w-5 text-red-500 mt-1 flex-shrink-0" />
+                            <div>
+                              <p className="font-medium text-oanic-dark">Scaling Difficulties</p>
+                              <p className="text-sm text-oanic-gray">
+                                Manual processes can't keep pace with growing data volumes and project demands
+                              </p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* Data Labelers & Workforce */}
+                    <div className="grid md:grid-cols-2 gap-8">
+                      <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-8 border border-white/40 shadow-lg">
+                        <div className="flex items-center gap-3 mb-6">
+                          <Users className="h-8 w-8 text-green-600" />
+                          <h4 className="font-heading font-semibold text-2xl text-oanic-dark">Data Labelers & Workforce</h4>
+                        </div>
+                        <div className="space-y-4">
+                          <div className="flex items-start gap-3">
+                            <DollarSign className="h-5 w-5 text-red-500 mt-1 flex-shrink-0" />
+                            <div>
+                              <p className="font-medium text-oanic-dark">Low Compensation & No Incentives</p>
+                              <p className="text-sm text-oanic-gray">
+                                Minimal pay with no quality-based rewards leading to high turnover rates
+                              </p>
+                            </div>
+                          </div>
+                          <div className="flex items-start gap-3">
+                            <UserX className="h-5 w-5 text-red-500 mt-1 flex-shrink-0" />
+                            <div>
+                              <p className="font-medium text-oanic-dark">Lack of Career Development</p>
+                              <p className="text-sm text-oanic-gray">
+                                No clear progression paths or skill development opportunities in traditional platforms
+                              </p>
+                            </div>
+                          </div>
+                          <div className="flex items-start gap-3">
+                            <Brain className="h-5 w-5 text-red-500 mt-1 flex-shrink-0" />
+                            <div>
+                              <p className="font-medium text-oanic-dark">Complex Task Requirements</p>
+                              <p className="text-sm text-oanic-gray">
+                                Domain-specific tasks require extensive training but offer limited long-term value
+                              </p>
+                            </div>
+                          </div>
+                          <div className="flex items-start gap-3">
+                            <Shield className="h-5 w-5 text-red-500 mt-1 flex-shrink-0" />
+                            <div>
+                              <p className="font-medium text-oanic-dark">No Data Ownership Rights</p>
+                              <p className="text-sm text-oanic-gray">
+                                Contributors have no stake in the value created from their labeling work
+                              </p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+
+                      {/* Platform Providers */}
+                      <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-8 border border-white/40 shadow-lg">
+                        <div className="flex items-center gap-3 mb-6">
+                          <Database className="h-8 w-8 text-orange-600" />
+                          <h4 className="font-heading font-semibold text-2xl text-oanic-dark">Platform Providers</h4>
+                        </div>
+                        <div className="space-y-4">
+                          <div className="flex items-start gap-3">
+                            <Users className="h-5 w-5 text-red-500 mt-1 flex-shrink-0" />
+                            <div>
+                              <p className="font-medium text-oanic-dark">Workforce Management Challenges</p>
+                              <p className="text-sm text-oanic-gray">
+                                High churn rates and expensive retraining cycles for specialized annotators
+                              </p>
+                            </div>
+                          </div>
+                          <div className="flex items-start gap-3">
+                            <Target className="h-5 w-5 text-red-500 mt-1 flex-shrink-0" />
+                            <div>
+                              <p className="font-medium text-oanic-dark">Quality Control Overhead</p>
+                              <p className="text-sm text-oanic-gray">
+                                Manual review processes and expert validation requirements increase operational costs
+                              </p>
+                            </div>
+                          </div>
+                          <div className="flex items-start gap-3">
+                            <Zap className="h-5 w-5 text-red-500 mt-1 flex-shrink-0" />
+                            <div>
+                              <p className="font-medium text-oanic-dark">Scalability Limitations</p>
+                              <p className="text-sm text-oanic-gray">
+                                Centralized infrastructure struggles with growing data volumes and global workforce coordination
+                              </p>
+                            </div>
+                          </div>
+                          <div className="flex items-start gap-3">
+                            <Building2 className="h-5 w-5 text-red-500 mt-1 flex-shrink-0" />
+                            <div>
+                              <p className="font-medium text-oanic-dark">Competitive Pressure</p>
+                              <p className="text-sm text-oanic-gray">
+                                Race to bottom pricing while maintaining quality standards and profitability
+                              </p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Impact Summary */}
+                  <div className="backdrop-blur-lg bg-gradient-to-r from-red-50/80 to-orange-50/80 rounded-2xl p-8 border border-red-100/60">
+                    <h4 className="font-heading font-semibold text-2xl text-center mb-6 text-oanic-dark">Market Impact Summary</h4>
+                    <div className="grid md:grid-cols-3 gap-6 text-center">
+                      <div>
+                        <div className="text-3xl font-bold text-red-600 mb-2">$580B</div>
+                        <div className="text-oanic-gray text-sm">Lost AI project value due to poor data quality annually</div>
+                      </div>
+                      <div>
+                        <div className="text-3xl font-bold text-red-600 mb-2">67%</div>
+                        <div className="text-oanic-gray text-sm">Of AI projects fail due to data-related issues</div>
+                      </div>
+                      <div>
+                        <div className="text-3xl font-bold text-red-600 mb-2">45%</div>
+                        <div className="text-oanic-gray text-sm">Workforce turnover rate in data labeling industry</div>
+                      </div>
+                    </div>
+                  </div>
                 </div>
               </PitchSection>
 
               {/* Solution */}
               <PitchSection>
-                <div className="backdrop-blur-xl bg-gradient-to-br from-oanic-primary/10 to-blue-500/10 rounded-3xl p-8 border border-white/30 shadow-xl">
+                <div className="backdrop-blur-xl bg-gradient-to-br from-green-500/10 to-blue-500/10 rounded-3xl p-8 border border-white/30 shadow-xl">
                   <div className="text-center mb-12">
-                    <h2 className="font-heading font-bold text-4xl mb-4 text-oanic-dark">Our Solution</h2>
-                    <p className="text-xl text-oanic-gray max-w-3xl mx-auto">
-                      Blockchain-powered data labeling with tokenized incentives, decentralized storage, and NFT
-                      datasets
-                    </p>
+                    <h2 className="font-heading font-bold text-4xl text-oanic-dark mb-6">The Solution</h2>
+
+                    <div className="backdrop-blur-lg bg-white/70 rounded-2xl p-8 border border-white/40 shadow-lg mb-12">
+                      <div className="flex items-center justify-center gap-4 mb-6">
+                        <div className="w-16 h-16 bg-gradient-to-br from-oanic-primary to-blue-600 rounded-2xl flex items-center justify-center">
+                          <Layers className="h-8 w-8 text-white" />
+                        </div>
+                        <div className="text-center">
+                          <h3 className="font-heading font-bold text-3xl text-oanic-dark">Meet OanicAI</h3>
+                          <p className="text-lg text-oanic-gray">Where AI meets human creativity</p>
+                        </div>
+                      </div>
+                      <p className="text-lg text-oanic-gray leading-relaxed text-center max-w-2xl mx-auto mb-8">
+                        We're revolutionizing how the world labels data. By connecting brilliant minds globally through blockchain
+                        technology, we've created a fair, transparent ecosystem where quality work gets rewarded and AI gets the
+                        data it deserves.
+                      </p>
+                      <div className="grid md:grid-cols-3 gap-6">
+                        <div className="text-center">
+                          <div className="text-3xl font-bold text-green-600 mb-2">95%+</div>
+                          <div className="text-sm text-oanic-gray">Quality Accuracy</div>
+                        </div>
+                        <div className="text-center">
+                          <div className="text-3xl font-bold text-green-600 mb-2">70%</div>
+                          <div className="text-sm text-oanic-gray">Cost Reduction</div>
+                        </div>
+                        <div className="text-center">
+                          <div className="text-3xl font-bold text-green-600 mb-2">10x</div>
+                          <div className="text-sm text-oanic-gray">Faster Delivery</div>
+                        </div>
+                      </div>
+                    </div>
                   </div>
-                  <div className="grid md:grid-cols-3 gap-8 mb-12">
-                    <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 border border-white/40">
-                      <CheckCircle className="h-12 w-12 mb-4 text-oanic-accent" />
-                      <h3 className="font-heading font-semibold text-xl mb-4 text-oanic-dark">99.5% Accuracy</h3>
-                      <p className="text-oanic-gray">
-                        Multi-stage validation with consensus mechanisms and AI anomaly detection ensures
-                        industry-leading precision
-                      </p>
+
+                  <div className="grid md:grid-cols-2 gap-8 mb-12">
+                    <div className="backdrop-blur-lg bg-gradient-to-br from-blue-50/80 to-green-50/80 rounded-2xl p-6 border border-blue-100/60 shadow-lg">
+                      <div className="flex items-center gap-3 mb-4">
+                        <Building2 className="h-6 w-6 text-blue-600" />
+                        <h4 className="font-heading font-semibold text-xl text-oanic-dark">For AI Companies</h4>
+                      </div>
+                      <div className="space-y-3">
+                        <div className="flex items-start gap-2">
+                          <CheckCircle className="h-4 w-4 text-green-500 mt-1 flex-shrink-0" />
+                          <p className="text-sm text-oanic-gray">95%+ accuracy with blockchain verification</p>
+                        </div>
+                        <div className="flex items-start gap-2">
+                          <TrendingUp className="h-4 w-4 text-green-500 mt-1 flex-shrink-0" />
+                          <p className="text-sm text-oanic-gray">10x faster delivery with global workforce</p>
+                        </div>
+                        <div className="flex items-start gap-2">
+                          <DollarSign className="h-4 w-4 text-green-500 mt-1 flex-shrink-0" />
+                          <p className="text-sm text-oanic-gray">70% cost reduction, no platform fees</p>
+                        </div>
+                      </div>
                     </div>
-                    <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 border border-white/40">
-                      <Zap className="h-12 w-12 mb-4 text-yellow-500" />
-                      <h3 className="font-heading font-semibold text-xl mb-4 text-oanic-dark">5x Faster Delivery</h3>
-                      <p className="text-oanic-gray">
-                        Global workforce with AI-powered task matching delivers results in 2-5 days instead of weeks
-                      </p>
+
+                    <div className="backdrop-blur-lg bg-gradient-to-br from-purple-50/80 to-blue-50/80 rounded-2xl p-6 border border-purple-100/60 shadow-lg">
+                      <div className="flex items-center gap-3 mb-4">
+                        <Brain className="h-6 w-6 text-purple-600" />
+                        <h4 className="font-heading font-semibold text-xl text-oanic-dark">For Data Scientists</h4>
+                      </div>
+                      <div className="space-y-3">
+                        <div className="flex items-start gap-2">
+                          <Target className="h-4 w-4 text-green-500 mt-1 flex-shrink-0" />
+                          <p className="text-sm text-oanic-gray">Consistent, high-quality datasets</p>
+                        </div>
+                        <div className="flex items-start gap-2">
+                          <Globe className="h-4 w-4 text-green-500 mt-1 flex-shrink-0" />
+                          <p className="text-sm text-oanic-gray">Access to diverse, global datasets</p>
+                        </div>
+                        <div className="flex items-start gap-2">
+                          <Zap className="h-4 w-4 text-green-500 mt-1 flex-shrink-0" />
+                          <p className="text-sm text-oanic-gray">Infinite scalability on demand</p>
+                        </div>
+                      </div>
                     </div>
-                    <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 border border-white/40">
-                      <DollarSign className="h-12 w-12 mb-4 text-oanic-accent" />
-                      <h3 className="font-heading font-semibold text-xl mb-4 text-oanic-dark">70% Cost Reduction</h3>
-                      <p className="text-oanic-gray">
-                        Decentralized infrastructure and tokenized incentives reduce costs to $0.03-$0.60 per annotation
-                      </p>
+
+                    <div className="backdrop-blur-lg bg-gradient-to-br from-green-50/80 to-yellow-50/80 rounded-2xl p-6 border border-green-100/60 shadow-lg">
+                      <div className="flex items-center gap-3 mb-4">
+                        <Users className="h-6 w-6 text-green-600" />
+                        <h4 className="font-heading font-semibold text-xl text-oanic-dark">For Contributors</h4>
+                      </div>
+                      <div className="space-y-3">
+                        <div className="flex items-start gap-2">
+                          <Coins className="h-4 w-4 text-green-500 mt-1 flex-shrink-0" />
+                          <p className="text-sm text-oanic-gray">Fair crypto payments + quality bonuses</p>
+                        </div>
+                        <div className="flex items-start gap-2">
+                          <Award className="h-4 w-4 text-green-500 mt-1 flex-shrink-0" />
+                          <p className="text-sm text-oanic-gray">Blockchain-verified credentials</p>
+                        </div>
+                        <div className="flex items-start gap-2">
+                          <Shield className="h-4 w-4 text-green-500 mt-1 flex-shrink-0" />
+                          <p className="text-sm text-oanic-gray">Data ownership rights & royalties</p>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div className="backdrop-blur-lg bg-gradient-to-br from-orange-50/80 to-red-50/80 rounded-2xl p-6 border border-orange-100/60 shadow-lg">
+                      <div className="flex items-center gap-3 mb-4">
+                        <Database className="h-6 w-6 text-orange-600" />
+                        <h4 className="font-heading font-semibold text-xl text-oanic-dark">For Platforms</h4>
+                      </div>
+                      <div className="space-y-3">
+                        <div className="flex items-start gap-2">
+                          <TrendingUp className="h-4 w-4 text-green-500 mt-1 flex-shrink-0" />
+                          <p className="text-sm text-oanic-gray">Automated quality control</p>
+                        </div>
+                        <div className="flex items-start gap-2">
+                          <Layers className="h-4 w-4 text-green-500 mt-1 flex-shrink-0" />
+                          <p className="text-sm text-oanic-gray">Self-scaling infrastructure</p>
+                        </div>
+                        <div className="flex items-start gap-2">
+                          <Coins className="h-4 w-4 text-green-500 mt-1 flex-shrink-0" />
+                          <p className="text-sm text-oanic-gray">Token economy participation</p>
+                        </div>
+                      </div>
                     </div>
                   </div>
-                  <div className="backdrop-blur-lg bg-white/50 rounded-2xl p-8 border border-white/40">
-                    <h3 className="font-heading font-semibold text-2xl mb-6 text-center text-oanic-dark">
-                      Key Differentiators
+
+                  {/* Key Features & Advantages */}
+                  <div className="mb-12">
+                    <h3 className="font-heading font-semibold text-3xl text-center mb-8 text-oanic-dark">
+                      Key Features & Advantages
                     </h3>
-                    <div className="grid md:grid-cols-2 gap-8">
+
+                    <div className="grid md:grid-cols-3 gap-6">
+                      <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 border border-white/40 shadow-lg text-center">
+                        <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                          <Shield className="h-6 w-6 text-blue-600" />
+                        </div>
+                        <h4 className="font-heading font-semibold text-lg mb-2 text-oanic-dark">Blockchain Security</h4>
+                        <p className="text-oanic-gray text-sm">Immutable records and cryptographic protection</p>
+                      </div>
+
+                      <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 border border-white/40 shadow-lg text-center">
+                        <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                          <Coins className="h-6 w-6 text-green-600" />
+                        </div>
+                        <h4 className="font-heading font-semibold text-lg mb-2 text-oanic-dark">Smart Contracts</h4>
+                        <p className="text-oanic-gray text-sm">Automated payments and quality verification</p>
+                      </div>
+
+                      <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 border border-white/40 shadow-lg text-center">
+                        <div className="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                          <Globe className="h-6 w-6 text-purple-600" />
+                        </div>
+                        <h4 className="font-heading font-semibold text-lg mb-2 text-oanic-dark">Global Network</h4>
+                        <p className="text-oanic-gray text-sm">Worldwide talent with diverse expertise</p>
+                      </div>
+
+                      <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 border border-white/40 shadow-lg text-center">
+                        <div className="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                          <Award className="h-6 w-6 text-orange-600" />
+                        </div>
+                        <h4 className="font-heading font-semibold text-lg mb-2 text-oanic-dark">Quality Incentives</h4>
+                        <p className="text-oanic-gray text-sm">Performance-based rewards system</p>
+                      </div>
+
+                      <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 border border-white/40 shadow-lg text-center">
+                        <div className="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                          <Zap className="h-6 w-6 text-red-600" />
+                        </div>
+                        <h4 className="font-heading font-semibold text-lg mb-2 text-oanic-dark">Real-Time Processing</h4>
+                        <p className="text-oanic-gray text-sm">Parallel processing for rapid delivery</p>
+                      </div>
+
+                      <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 border border-white/40 shadow-lg text-center">
+                        <div className="w-12 h-12 bg-teal-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                          <Target className="h-6 w-6 text-teal-600" />
+                        </div>
+                        <h4 className="font-heading font-semibold text-lg mb-2 text-oanic-dark">AI-Powered QC</h4>
+                        <p className="text-oanic-gray text-sm">Automated inconsistency detection</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Market Impact & References */}
+                  <div className="backdrop-blur-lg bg-gradient-to-r from-green-50/80 to-blue-50/80 rounded-2xl p-6 border border-green-100/60">
+                    <h4 className="font-heading font-semibold text-2xl text-center mb-6 text-oanic-dark">Market Transformation</h4>
+                    <div className="grid md:grid-cols-4 gap-4 text-center mb-4">
                       <div>
-                        <h4 className="font-semibold text-lg mb-4 text-oanic-dark">Blockchain Infrastructure</h4>
-                        <ul className="space-y-2 text-oanic-gray">
-                          <li>• BNB Greenfield for decentralized storage</li>
-                          <li>• Smart contracts for automated payments</li>
-                          <li>• Immutable audit trails and provenance</li>
-                          <li>• Cross-chain compatibility (ETH, BSC, Polygon)</li>
-                        </ul>
+                        <div className="text-2xl font-bold text-green-600 mb-1">$0.7B</div>
+                        <div className="text-oanic-gray text-xs">
+                          Blockchain AI market 2025
+                          <a
+                            href="https://blog.tbrc.info/2025/04/blockchain-artificial-intelligence-market-trends-2/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center ml-1 text-blue-600 hover:text-blue-800"
+                          >
+                            <ExternalLink className="h-3 w-3" />
+                          </a>
+                        </div>
                       </div>
                       <div>
-                        <h4 className="font-semibold text-lg mb-4 text-oanic-dark">Token Economy</h4>
-                        <ul className="space-y-2 text-oanic-gray">
-                          <li>• $OANIC rewards for quality labeling</li>
-                          <li>• Staking rewards (8-15% APY)</li>
-                          <li>• Performance multipliers (up to 3x)</li>
-                          <li>• NFT dataset marketplace</li>
-                        </ul>
+                        <div className="text-2xl font-bold text-green-600 mb-1">23.2%</div>
+                        <div className="text-oanic-gray text-xs">
+                          Annual growth rate
+                          <a
+                            href="https://blog.tbrc.info/2025/04/blockchain-artificial-intelligence-market-trends-2/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center ml-1 text-blue-600 hover:text-blue-800"
+                          >
+                            <ExternalLink className="h-3 w-3" />
+                          </a>
+                        </div>
+                      </div>
+                      <div>
+                        <div className="text-2xl font-bold text-green-600 mb-1">30%</div>
+                        <div className="text-oanic-gray text-xs">
+                          Efficiency improvement
+                          <a
+                            href="https://smartdev.com/ai-use-cases-in-blockchain/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center ml-1 text-blue-600 hover:text-blue-800"
+                          >
+                            <ExternalLink className="h-3 w-3" />
+                          </a>
+                        </div>
+                      </div>
+                      <div>
+                        <div className="text-2xl font-bold text-green-600 mb-1">15%</div>
+                        <div className="text-oanic-gray text-xs">
+                          Cost reduction
+                          <a
+                            href="https://smartdev.com/ai-use-cases-in-blockchain/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center ml-1 text-blue-600 hover:text-blue-800"
+                          >
+                            <ExternalLink className="h-3 w-3" />
+                          </a>
+                        </div>
                       </div>
                     </div>
                   </div>
                 </div>
+
               </PitchSection>
 
-              {/* Market Opportunity - Removed dark background, added glass theme */}
+              {/* Market Opportunity  */}
               <PitchSection>
                 <div className="backdrop-blur-xl bg-gradient-to-br from-blue-50/80 to-indigo-50/80 rounded-3xl p-8 border border-white/30 shadow-xl">
                   <div className="text-center mb-12">
@@ -343,7 +757,7 @@ export default function Home() {
               </PitchSection>
 
               {/* Business Model */}
-               <PitchSection>
+              <PitchSection>
                 <div className="backdrop-blur-xl bg-white/70 rounded-3xl p-8 border border-white/20 shadow-xl">
                   <div className="text-center mb-12">
                     <h2 className="font-heading font-bold text-4xl text-oanic-dark mb-4">Business Model</h2>
@@ -436,9 +850,9 @@ export default function Home() {
                     </div>
                   </div>
                 </div>
-              </PitchSection> 
+              </PitchSection>
 
-               {/* Traction & Metrics */}
+              {/* Traction & Metrics */}
               {/* <PitchSection>
                 <div className="backdrop-blur-xl bg-gradient-to-br from-green-50/80 to-emerald-50/80 rounded-3xl p-8 border border-white/30 shadow-xl">
                   <div className="text-center mb-12">
