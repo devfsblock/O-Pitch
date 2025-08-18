@@ -737,41 +737,16 @@ export default function Home() {
                     </p>
                   </div>
 
+                  {/* First row: Market Growth & Market Statistics */}
                   <div className="grid md:grid-cols-2 gap-8 mb-12">
-                    <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-8 border border-white/40 aspect-square flex flex-col">
-                      <h3 className="font-heading font-semibold text-xl mb-6 text-center text-gray-900">
-                        Market Growth
-                      </h3>
+                    <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-8 border border-white/40 flex flex-col">
+                      <h3 className="font-heading font-semibold text-xl mb-6 text-center text-gray-900">Market Growth</h3>
                       <div className="flex-1 flex items-center justify-center">
                         <MarketGrowthChart />
                       </div>
                     </div>
-                    <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-8 border border-white/40 aspect-square flex flex-col">
-                      <h3 className="font-heading font-semibold text-xl mb-6 text-center text-gray-900">
-                        Market Segments
-                      </h3>
-                      <div className="flex-1 flex items-center justify-center">
-                        <MarketSegmentsPieChart />
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="mb-12">
-                    <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-8 border border-white/40 max-w-2xl mx-auto">
-                      <h3 className="font-heading font-semibold text-xl mb-6 text-center text-gray-900">
-                        Geographic Distribution
-                      </h3>
-                      <div className="h-80 flex items-center justify-center">
-                        <GeographicDistributionChart />
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="grid lg:grid-cols-3 gap-8 mb-12">
-                    <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 border border-white/40">
-                      <h3 className="font-heading font-semibold text-xl mb-4 text-center text-gray-900">
-                        Market Statistics
-                      </h3>
+                    <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 border border-white/40 flex flex-col">
+                      <h3 className="font-heading font-semibold text-xl mb-6 text-center text-gray-900">Market Statistics</h3>
                       <div className="grid grid-cols-2 gap-6">
                         <div className="text-center">
                           <div className="text-3xl font-bold mb-1" style={{ color: "#4F6BFE" }}>
@@ -799,46 +774,30 @@ export default function Home() {
                         </div>
                       </div>
                     </div>
+                  </div>
 
-                    <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 border border-white/40">
-                      <h3 className="font-heading font-semibold text-xl mb-4 text-center text-gray-900">
-                        Key Market Drivers
+                  {/* Second row: Pie charts */}
+                  <div className="grid md:grid-cols-2 gap-8 mb-12">
+                    <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-8 border border-white/40 flex flex-col">
+                      <h3 className="font-heading font-semibold text-xl mb-6 text-center text-gray-900">
+                        Geographic Distribution
                       </h3>
-                      <div className="space-y-4">
-                        {[
-                          { label: "Computer Vision", percentage: "45%", color: "#4F6BFE" },
-                          { label: "Natural Language Processing", percentage: "30%", color: "#6366F1" },
-                          { label: "Audio Annotation", percentage: "25%", color: "#8B5CF6" },
-                        ].map((item, i) => (
-                          <div key={i} className="flex items-center justify-between">
-                            <span className="text-gray-700 font-medium">{item.label}</span>
-                            <div className="flex items-center gap-2">
-                              <div className="w-16 h-2 bg-gray-200 rounded-full overflow-hidden">
-                                <div
-                                  className="h-full rounded-full transition-all duration-500"
-                                  style={{
-                                    width: item.percentage,
-                                    backgroundColor: item.color,
-                                  }}
-                                />
-                              </div>
-                              <span className="text-sm font-semibold" style={{ color: item.color }}>
-                                {item.percentage}
-                              </span>
-                            </div>
-                          </div>
-                        ))}
-                        <div className="pt-2 border-t border-gray-200">
-                          <div className="text-sm text-gray-600 space-y-1">
-                            <div>• Enterprise AI adoption accelerating</div>
-                            <div>• Regulatory requirements for AI transparency</div>
-                          </div>
-                        </div>
+                      <div className="h-80 flex items-center justify-center">
+                        <GeographicDistributionChart />
+                      </div>
+                    </div>
+                    <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-8 border border-white/40 flex flex-col">
+                      <h3 className="font-heading font-semibold text-xl mb-6 text-center text-gray-900">
+                        Market Segments
+                      </h3>
+                      <div className="h-80 flex items-center justify-center">
+                        <MarketSegmentsPieChart />
                       </div>
                     </div>
                   </div>
 
-                  <div className="mb-8">
+                  {/* Third: Projected Adoption Curve */}
+                  <div className="mb-12">
                     <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-8 border border-white/40">
                       <h3 className="font-heading font-semibold text-2xl mb-6 text-center text-gray-900">
                         Projected Adoption Curve
@@ -957,6 +916,37 @@ export default function Home() {
                           Hover over data points to see detailed projections • Based on industry research and market
                           analysis
                         </p>
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Last: Key Market Drivers horizontally */}
+                  <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 border border-white/40">
+                    <h3 className="font-heading font-semibold text-xl mb-4 text-center text-gray-900">Key Market Drivers</h3>
+                    <div className="flex flex-col md:flex-row md:items-center md:justify-center gap-6">
+                      {[
+                        { label: "Computer Vision", percentage: "45%", color: "#4F6BFE" },
+                        { label: "Natural Language Processing", percentage: "30%", color: "#6366F1" },
+                        { label: "Audio Annotation", percentage: "25%", color: "#8B5CF6" },
+                      ].map((item, i) => (
+                        <div key={i} className="flex flex-col items-center md:flex-row md:gap-2">
+                          <span className="text-gray-700 font-medium mb-2 md:mb-0">{item.label}</span>
+                          <div className="w-16 h-2 bg-gray-200 rounded-full overflow-hidden md:mx-2">
+                            <div
+                              className="h-full rounded-full transition-all duration-500"
+                              style={{ width: item.percentage, backgroundColor: item.color }}
+                            />
+                          </div>
+                          <span className="text-sm font-semibold" style={{ color: item.color }}>
+                            {item.percentage}
+                          </span>
+                        </div>
+                      ))}
+                    </div>
+                    <div className="pt-4 border-t border-gray-200 mt-4">
+                      <div className="text-sm text-gray-600 space-y-1 text-center">
+                        <div>• Enterprise AI adoption accelerating</div>
+                        <div>• Regulatory requirements for AI transparency</div>
                       </div>
                     </div>
                   </div>
@@ -1309,7 +1299,7 @@ export default function Home() {
                       {[
                         {
                           phase: "Q1 2025",
-                          title: "🚀 Platform Genesis",
+                                                   title: "🚀 Platform Genesis",
                           subtitle: "Foundation & Launch",
                           desc: "Core labeling platform with blockchain integration and initial user onboarding",
                           position: "left",
@@ -1372,7 +1362,7 @@ export default function Home() {
               </PitchSection>
 
               {/* Team */}
-              <PitchSection className="items-start justify-start min-h-0 mb-8 sm:mb-12">
+              {/* <PitchSection className="items-start justify-start min-h-0 mb-8 sm:mb-12">
                 <div className="backdrop-blur-xl bg-white/70 rounded-3xl p-8 border border-white/20 shadow-xl">
                   <div className="text-center mb-12">
                     <h2 className="font-bold text-4xl text-gray-900 mb-4 bg-gradient-to-r from-[#4F6BFE] to-[#7C3AED] bg-clip-text text-transparent">

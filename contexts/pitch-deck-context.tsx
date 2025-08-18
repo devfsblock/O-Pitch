@@ -22,7 +22,7 @@ const sectionTitles = [
   "Business Model",
   // "Competitive Analysis",
   "Go-to-Market Strategy",
-  "Founders",
+  // "Founders",
   "Next Steps"
 
   // "Investment Ask",
