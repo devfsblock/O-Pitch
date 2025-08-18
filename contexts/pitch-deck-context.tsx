@@ -23,10 +23,12 @@ const sectionTitles = [
   // "Traction & Metrics",
   // "Technology Stack",
   "Competitive Analysis",
-  "Financial Projections",
-  "Team",
-  "Roadmap",
-  "Investment Ask",
+  // "Financial Projections",
+    "Go-to-Market Strategy",
+  "Founders",
+  "Next Steps"
+
+  // "Investment Ask",
 ]
 
 const PitchDeckContext = createContext<PitchDeckContextType | undefined>(undefined)
