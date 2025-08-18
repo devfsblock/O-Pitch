@@ -20,11 +20,8 @@ const sectionTitles = [
   "The Solution",
   "Market Opportunity",
   "Business Model",
-  // "Traction & Metrics",
-  // "Technology Stack",
   "Competitive Analysis",
-  // "Financial Projections",
-    "Go-to-Market Strategy",
+  "Go-to-Market Strategy",
   "Founders",
   "Next Steps"
 

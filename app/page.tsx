@@ -6,13 +6,9 @@ import { BottomNavigation } from "@/components/bottom-navigation"
 import { VerticalSectionContainer } from "@/components/vertical-section-container"
 import { PitchSection } from "@/components/pitch-section"
 import { MarketGrowthChart } from "@/components/charts/market-growth-chart"
-import { AdoptionCurveChart } from "@/components/charts/adoption-curve-chart"
 import { CompetitiveAnalysisTable } from "@/components/charts/competitive-analysis-table"
-import { RoadmapTimeline } from "@/components/charts/roadmap-timeline"
 import { MarketSegmentsPieChart } from "@/components/charts/market-segments-pie-chart"
 import { GeographicDistributionChart } from "@/components/charts/geographic-distribution-chart"
-
-import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, LineChart, Line } from "recharts"
 import {
   Shield,
   Zap,
@@ -25,8 +21,6 @@ import {
   Mail,
   Layers,
   ExternalLink,
-  Linkedin,
-  X,
   AlertTriangle,
   DollarSign,
   CheckCircle,
@@ -36,9 +30,8 @@ import {
   TrendingDown,
   UserX,
   Database,
-  ArrowUpRight
-
 } from "lucide-react"
+
 // Revenue projection data
 const revenueProjectionData = [
   { year: "2026", revenue: 12, dataLabeling: 8.6, platformFees: 2.2, enterprise: 1.2 },
@@ -58,7 +51,7 @@ const revenueStreamData = [
 export default function Home() {
   return (
     <PitchDeckProvider>
-      <div className="min-h-screen bg-gradient-to-br from-gray-200 to-gray-150" >
+      <div className="min-h-screen bg-gradient-to-br from-gray-200 to-gray-150">
         <NavigationHeader />
         {/* SidebarNavigation is hidden on mobile, visible on tablet and desktop */}
         <div className="hidden md:block">
@@ -66,29 +59,34 @@ export default function Home() {
         </div>
         <Footer />
         <BottomNavigation />
-        <main className="main-content-with-sidebar sidebar-close transition-all duration-300 ease-in-out flex items-center justify-center pt-12 sm:pt-24"> {/* Adjusted padding top for mobile screens */}
-          <div className="max-w-5xl mx-auto px-4 pt-2">
+        <main className="main-content-with-sidebar sidebar-close transition-all duration-300 ease-in-out flex items-center justify-center pt-16 sm:pt-24 scroll-smooth">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-2">
             <VerticalSectionContainer>
               {/* Introduction */}
               <PitchSection>
-                <div className="backdrop-blur-xl bg-white/70 rounded-3xl p-8 border border-white/20 shadow-xl">
+                <div className="backdrop-blur-xl bg-white/70 rounded-3xl p-6 sm:p-8 border border-white/20 shadow-xl mb-8 sm:mb-12 md:mb-16">
                   <div className="flex flex-col items-center justify-center mb-8 sm:mb-12">
-                    <img src="/dextool_Rectangle.png" alt="OanicAI Logo" style={{ maxWidth: '12rem', width: '100%', height: 'auto', aspectRatio: '1 / 1', objectFit: 'contain' }} />
+                    <img
+                      src="/dextool_Rectangle.png"
+                      alt="OanicAI Logo"
+                      className="max-w-32 sm:max-w-48 w-full h-auto aspect-square object-contain"
+                    />
 
-                    <div className="text-center text-2xl sm:text-3xl font-semibold mb-4" style={{
-                      background: 'linear-gradient(90deg, #0ea5e9, #6366f1, #14b8a6)',
-                      WebkitBackgroundClip: 'text',
-                      WebkitTextFillColor: 'transparent',
-                      backgroundClip: 'text',
-                      color: 'transparent',
-                    }}>
+                    <div
+                      className="text-center text-xl sm:text-2xl md:text-3xl font-semibold mb-4"
+                      style={{
+                        background: "linear-gradient(90deg, #0ea5e9, #6366f1, #14b8a6)",
+                        WebkitBackgroundClip: "text",
+                        WebkitTextFillColor: "transparent",
+                        backgroundClip: "text",
+                        color: "transparent",
+                      }}
+                    >
                       The Contributor Layer of AI
                     </div>
                   </div>
-                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 mb-12">
-
-
-                    <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 border border-white/30 shadow-lg hover:shadow-xl transition-all hover:bg-white/70">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8 mb-12">
+                    <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-4 sm:p-6 border border-white/30 shadow-lg hover:shadow-xl transition-all hover:bg-white/70">
                       <div className="w-12 h-12 bg-oanic-accent/20 rounded-xl flex items-center justify-center mb-4 backdrop-blur-sm">
                         <Coins className="h-6 w-6 text-oanic-accent" />
                       </div>
@@ -98,7 +96,7 @@ export default function Home() {
                       </p>
                     </div>
 
-                    <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 border border-white/30 shadow-lg hover:shadow-xl transition-all hover:bg-white/70">
+                    <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-4 sm:p-6 border border-white/30 shadow-lg hover:shadow-xl transition-all hover:bg-white/70">
                       <div className="w-12 h-12 bg-oanic-primary/20 rounded-xl flex items-center justify-center mb-4 backdrop-blur-sm">
                         <Shield className="h-6 w-6 text-oanic-primary" />
                       </div>
@@ -109,7 +107,7 @@ export default function Home() {
                         Decentralized storage, full control, 70% cheaper.
                       </p>
                     </div>
-                    <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 border border-white/30 shadow-lg hover:shadow-xl transition-all hover:bg-white/70">
+                    <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-4 sm:p-6 border border-white/30 shadow-lg hover:shadow-xl transition-all hover:bg-white/70">
                       <div className="w-12 h-12 bg-green-500/20 rounded-xl flex items-center justify-center mb-4 backdrop-blur-sm">
                         <Zap className="h-6 w-6 text-green-500" />
                       </div>
@@ -118,20 +116,17 @@ export default function Home() {
                         AI speeds labeling, humans ensure precision.
                       </p>
                     </div>
-                    <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 border border-white/30 shadow-lg hover:shadow-xl transition-all hover:bg-white/70">
+                    <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-4 sm:p-6 border border-white/30 shadow-lg hover:shadow-xl transition-all hover:bg-white/70">
                       <div className="w-12 h-12 bg-blue-500/20 rounded-xl flex items-center justify-center mb-4 backdrop-blur-sm">
                         <TrendingUp className="h-6 w-6 text-blue-500" />
                       </div>
                       <h3 className="font-heading font-semibold text-xl text-oanic-dark mb-3">99.5% Accuracy</h3>
                       <p className="text-oanic-gray text-sm leading-relaxed">
                         Multi-step checks deliver 99.5% accuracy.
-
                       </p>
                     </div>
 
-
-
-                    <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 border border-white/30 shadow-lg hover:shadow-xl transition-all hover:bg-white/70">
+                    <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-4 sm:p-6 border border-white/30 shadow-lg hover:shadow-xl transition-all hover:bg-white/70">
                       <div className="w-12 h-12 bg-purple-500/20 rounded-xl flex items-center justify-center mb-4 backdrop-blur-sm">
                         <Globe className="h-6 w-6 text-purple-500" />
                       </div>
@@ -140,11 +135,10 @@ export default function Home() {
                       </h3>
                       <p className="text-oanic-gray text-sm leading-relaxed">
                         Turn datasets into authentic, monetized NFTs.
-
                       </p>
                     </div>
 
-                    <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 border border-white/30 shadow-lg hover:shadow-xl transition-all hover:bg-white/70">
+                    <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-4 sm:p-6 border border-white/30 shadow-lg hover:shadow-xl transition-all hover:bg-white/70">
                       <div className="w-12 h-12 bg-orange-500/20 rounded-xl flex items-center justify-center mb-4 backdrop-blur-sm">
                         <Users className="h-6 w-6 text-orange-500" />
                       </div>
@@ -156,7 +150,7 @@ export default function Home() {
                   </div>
 
                   <div className="text-center">
-                    <div className="inline-flex items-center gap-2 backdrop-blur-sm bg-oanic-primary/10 text-oanic-primary px-6 py-3 rounded-full font-medium border border-oanic-primary/20">
+                    <div className="inline-flex items-center gap-2 backdrop-blur-sm bg-oanic-primary/10 text-oanic-primary px-4 sm:px-6 py-3 rounded-full font-medium border border-oanic-primary/20 text-sm sm:text-base">
                       <span>Navigate through the slides to learn more</span>
                       <TrendingUp className="h-4 w-4" />
                     </div>
@@ -166,27 +160,29 @@ export default function Home() {
 
               {/* Problem Statement */}
               <PitchSection className="items-start justify-start min-h-0">
-                <div className="backdrop-blur-xl bg-gradient-to-br from-oanic-primary/10 to-blue-500/10 rounded-3xl p-8 border border-white/30 shadow-xl">
-                  <div className="text-center mb-12">
-                    <h2 className="font-heading font-bold text-4xl text-oanic-dark mb-4">The Problem</h2>
-                    <p className="text-xl text-oanic-gray max-w-3xl mx-auto">
-                      The $1.45B AI data labeling market faces critical challenges that limit AI development speed and quality
-                      across all stakeholders
+                <div className="backdrop-blur-xl bg-gradient-to-br from-oanic-primary/10 to-blue-500/10 rounded-3xl p-6 sm:p-8 border border-white/30 shadow-xl mb-8 sm:mb-12 md:mb-16">
+                  <div className="text-center mb-8 sm:mb-12">
+                    <h2 className="font-heading font-bold text-2xl sm:text-3xl lg:text-4xl text-oanic-dark mb-4">
+                      The Problem
+                    </h2>
+                    <p className="text-lg sm:text-xl text-oanic-gray max-w-3xl mx-auto">
+                      The $1.45B AI data labeling market faces critical challenges that limit AI development speed and
+                      quality across all stakeholders
                     </p>
                   </div>
 
                   {/* Core Market Problems */}
-                  <div className="grid md:grid-cols-2 gap-12 mb-16">
-                    <div className="space-y-8">
+                  <div className="grid md:grid-cols-2 gap-8 sm:gap-12 mb-12 sm:mb-16">
+                    <div className="space-y-6 sm:space-y-8">
                       <div className="flex items-start gap-4">
                         <div className="w-12 h-12 bg-red-50/90 backdrop-blur-sm rounded-full flex items-center justify-center flex-shrink-0 border border-red-100/60">
                           <AlertTriangle className="h-6 w-6 text-red-600" />
                         </div>
                         <div>
-                          <h3 className="font-heading font-semibold text-xl mb-3">Quality Inconsistency</h3>
-                          <p className="text-oanic-gray">
-                            Traditional platforms achieve only 85-90% accuracy due to poor quality control and lack of proper
-                            incentives for labelers
+                          <h3 className="font-heading font-semibold text-lg sm:text-xl mb-3">Quality Inconsistency</h3>
+                          <p className="text-oanic-gray text-sm sm:text-base">
+                            Traditional platforms achieve only 85-90% accuracy due to poor quality control and lack of
+                            proper incentives for labelers
                           </p>
                         </div>
                       </div>
@@ -195,10 +191,12 @@ export default function Home() {
                           <DollarSign className="h-6 w-6 text-red-600" />
                         </div>
                         <div>
-                          <h3 className="font-heading font-semibold text-xl mb-3">High Costs & Slow Turnaround</h3>
-                          <p className="text-oanic-gray">
-                            Enterprise clients pay $0.10-$2.00 per annotation with 2-4 week delivery times, creating bottlenecks in
-                            AI development cycles
+                          <h3 className="font-heading font-semibold text-lg sm:text-xl mb-3">
+                            High Costs & Slow Turnaround
+                          </h3>
+                          <p className="text-oanic-gray text-sm sm:text-base">
+                            Enterprise clients pay $0.10-$2.00 per annotation with 2-4 week delivery times, creating
+                            bottlenecks in
                           </p>
                         </div>
                       </div>
@@ -207,17 +205,19 @@ export default function Home() {
                           <Shield className="h-6 w-6 text-red-600" />
                         </div>
                         <div>
-                          <h3 className="font-heading font-semibold text-xl mb-3">Data Ownership Issues</h3>
-                          <p className="text-oanic-gray">
-                            Centralized platforms control data with no transparency, limiting monetization opportunities and
-                            creating vendor lock-in
+                          <h3 className="font-heading font-semibold text-lg sm:text-xl mb-3">Data Ownership Issues</h3>
+                          <p className="text-oanic-gray text-sm sm:text-base">
+                            Centralized platforms control data with no transparency, limiting monetization opportunities
+                            and creating vendor lock-in
                           </p>
                         </div>
                       </div>
                     </div>
-                    <div className="backdrop-blur-lg bg-white/70 rounded-2xl p-8 border border-white/40 shadow-lg">
-                      <h3 className="font-heading font-semibold text-2xl mb-6">Market Pain Points</h3>
-                      <div className="space-y-4">
+                    <div className="backdrop-blur-lg bg-white/70 rounded-2xl p-6 sm:p-8 border border-white/40 shadow-lg">
+                      <h3 className="font-heading font-semibold text-xl sm:text-2xl mb-4 sm:mb-6">
+                        Market Pain Points
+                      </h3>
+                      <div className="space-y-3 sm:space-y-4">
                         <div className="flex justify-between items-center">
                           <span>Average Accuracy Rate</span>
                           <span className="font-semibold text-red-600">85-90%</span>
@@ -243,19 +243,21 @@ export default function Home() {
                   </div>
 
                   {/* Stakeholder-Specific Pain Points */}
-                  <div className="mb-8">
-                    <h3 className="font-heading font-semibold text-3xl text-center mb-12 text-oanic-dark">
+                  <div className="mb-6 sm:mb-8">
+                    <h3 className="font-heading font-semibold text-2xl sm:text-3xl text-center mb-8 sm:mb-12 text-oanic-dark">
                       Stakeholder Pain Points
                     </h3>
 
                     {/* AI Companies & Enterprises */}
-                    <div className="grid md:grid-cols-2 gap-8 mb-12">
-                      <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-8 border border-white/40 shadow-lg">
-                        <div className="flex items-center gap-3 mb-6">
+                    <div className="grid md:grid-cols-2 gap-6 sm:gap-8 mb-8 sm:mb-12">
+                      <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 sm:p-8 border border-white/40 shadow-lg">
+                        <div className="flex items-center gap-3 mb-4 sm:mb-6">
                           <Building2 className="h-8 w-8 text-blue-600" />
-                          <h4 className="font-heading font-semibold text-2xl text-oanic-dark">AI Companies & Enterprises</h4>
+                          <h4 className="font-heading font-semibold text-xl sm:text-2xl text-oanic-dark">
+                            AI Companies & Enterprises
+                          </h4>
                         </div>
-                        <div className="space-y-4">
+                        <div className="space-y-3 sm:space-y-4">
                           <div className="flex items-start gap-3">
                             <TrendingDown className="h-5 w-5 text-red-500 mt-1 flex-shrink-0" />
                             <div>
@@ -296,18 +298,21 @@ export default function Home() {
                       </div>
 
                       {/* Data Scientists & ML Engineers */}
-                      <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-8 border border-white/40 shadow-lg">
-                        <div className="flex items-center gap-3 mb-6">
+                      <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 sm:p-8 border border-white/40 shadow-lg">
+                        <div className="flex items-center gap-3 mb-4 sm:mb-6">
                           <Brain className="h-8 w-8 text-purple-600" />
-                          <h4 className="font-heading font-semibold text-2xl text-oanic-dark">Data Scientists & ML Engineers</h4>
+                          <h4 className="font-heading font-semibold text-xl sm:text-2xl text-oanic-dark">
+                            Data Scientists & ML Engineers
+                          </h4>
                         </div>
-                        <div className="space-y-4">
+                        <div className="space-y-3 sm:space-y-4">
                           <div className="flex items-start gap-3">
                             <Target className="h-5 w-5 text-red-500 mt-1 flex-shrink-0" />
                             <div>
                               <p className="font-medium text-oanic-dark">Inconsistent Data Quality</p>
                               <p className="text-sm text-oanic-gray">
-                                Lack of standardized frameworks creates dataset inconsistencies and model training issues
+                                Lack of standardized frameworks creates dataset inconsistencies and model training
+                                issues
                               </p>
                             </div>
                           </div>
@@ -343,13 +348,15 @@ export default function Home() {
                     </div>
 
                     {/* Data Labelers & Workforce */}
-                    <div className="grid md:grid-cols-2 gap-8">
-                      <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-8 border border-white/40 shadow-lg">
-                        <div className="flex items-center gap-3 mb-6">
+                    <div className="grid md:grid-cols-2 gap-6 sm:gap-8">
+                      <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 sm:p-8 border border-white/40 shadow-lg">
+                        <div className="flex items-center gap-3 mb-4 sm:mb-6">
                           <Users className="h-8 w-8 text-green-600" />
-                          <h4 className="font-heading font-semibold text-2xl text-oanic-dark">Data Labelers & Workforce</h4>
+                          <h4 className="font-heading font-semibold text-xl sm:text-2xl text-oanic-dark">
+                            Data Labelers & Workforce
+                          </h4>
                         </div>
-                        <div className="space-y-4">
+                        <div className="space-y-3 sm:space-y-4">
                           <div className="flex items-start gap-3">
                             <DollarSign className="h-5 w-5 text-red-500 mt-1 flex-shrink-0" />
                             <div>
@@ -390,12 +397,14 @@ export default function Home() {
                       </div>
 
                       {/* Platform Providers */}
-                      <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-8 border border-white/40 shadow-lg">
-                        <div className="flex items-center gap-3 mb-6">
+                      <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 sm:p-8 border border-white/40 shadow-lg">
+                        <div className="flex items-center gap-3 mb-4 sm:mb-6">
                           <Database className="h-8 w-8 text-orange-600" />
-                          <h4 className="font-heading font-semibold text-2xl text-oanic-dark">Platform Providers</h4>
+                          <h4 className="font-heading font-semibold text-xl sm:text-2xl text-oanic-dark">
+                            Platform Providers
+                          </h4>
                         </div>
-                        <div className="space-y-4">
+                        <div className="space-y-3 sm:space-y-4">
                           <div className="flex items-start gap-3">
                             <Users className="h-5 w-5 text-red-500 mt-1 flex-shrink-0" />
                             <div>
@@ -419,7 +428,8 @@ export default function Home() {
                             <div>
                               <p className="font-medium text-oanic-dark">Scalability Limitations</p>
                               <p className="text-sm text-oanic-gray">
-                                Centralized infrastructure struggles with growing data volumes and global workforce coordination
+                                Centralized infrastructure struggles with growing data volumes and global workforce
+                                coordination
                               </p>
                             </div>
                           </div>
@@ -438,20 +448,28 @@ export default function Home() {
                   </div>
 
                   {/* Impact Summary */}
-                  <div className="backdrop-blur-lg bg-gradient-to-r from-red-50/80 to-orange-50/80 rounded-2xl p-8 border border-red-100/60">
-                    <h4 className="font-heading font-semibold text-2xl text-center mb-6 text-oanic-dark">Market Impact Summary</h4>
-                    <div className="grid md:grid-cols-3 gap-6 text-center">
+                  <div className="backdrop-blur-lg bg-gradient-to-r from-red-50/80 to-orange-50/80 rounded-2xl p-6 sm:p-8 border border-red-100/60">
+                    <h4 className="font-heading font-semibold text-xl sm:text-2xl text-center mb-4 sm:mb-6 text-oanic-dark">
+                      Market Impact Summary
+                    </h4>
+                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 text-center">
                       <div>
-                        <div className="text-3xl font-bold text-red-600 mb-2">$580B</div>
-                        <div className="text-oanic-gray text-sm">Lost AI project value due to poor data quality annually</div>
+                        <div className="text-2xl sm:text-3xl font-bold text-red-600 mb-2">$580B</div>
+                        <div className="text-oanic-gray text-xs sm:text-sm">
+                          Lost AI project value due to poor data quality annually
+                        </div>
                       </div>
                       <div>
-                        <div className="text-3xl font-bold text-red-600 mb-2">67%</div>
-                        <div className="text-oanic-gray text-sm">Of AI projects fail due to data-related issues</div>
+                        <div className="text-2xl sm:text-3xl font-bold text-red-600 mb-2">67%</div>
+                        <div className="text-oanic-gray text-xs sm:text-sm">
+                          Of AI projects fail due to data-related issues
+                        </div>
                       </div>
                       <div>
-                        <div className="text-3xl font-bold text-red-600 mb-2">45%</div>
-                        <div className="text-oanic-gray text-sm">Workforce turnover rate in data labeling industry</div>
+                        <div className="text-2xl sm:text-3xl font-bold text-red-600 mb-2">45%</div>
+                        <div className="text-oanic-gray text-xs sm:text-sm">
+                          Workforce turnover rate in data labeling industry
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -475,9 +493,9 @@ export default function Home() {
                         </div>
                       </div>
                       <p className="text-lg text-oanic-gray leading-relaxed text-center max-w-2xl mx-auto mb-8">
-                        We're revolutionizing how the world labels data. By connecting brilliant minds globally through blockchain
-                        technology, we've created a fair, transparent ecosystem where quality work gets rewarded and AI gets the
-                        data it deserves.
+                        We're revolutionizing how the world labels data. By connecting brilliant minds globally through
+                        blockchain technology, we've created a fair, transparent ecosystem where quality work gets
+                        rewarded and AI gets the data it deserves.
                       </p>
                       <div className="grid md:grid-cols-3 gap-6">
                         <div className="text-center">
@@ -625,7 +643,9 @@ export default function Home() {
                         <div className="w-12 h-12 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-3">
                           <Zap className="h-6 w-6 text-red-600" />
                         </div>
-                        <h4 className="font-heading font-semibold text-lg mb-2 text-oanic-dark">Real-Time Processing</h4>
+                        <h4 className="font-heading font-semibold text-lg mb-2 text-oanic-dark">
+                          Real-Time Processing
+                        </h4>
                         <p className="text-oanic-gray text-sm">Parallel processing for rapid delivery</p>
                       </div>
 
@@ -641,7 +661,9 @@ export default function Home() {
 
                   {/* Market Impact & References */}
                   <div className="backdrop-blur-lg bg-gradient-to-r from-green-50/80 to-blue-50/80 rounded-2xl p-6 border border-green-100/60">
-                    <h4 className="font-heading font-semibold text-2xl text-center mb-6 text-oanic-dark">Market Transformation</h4>
+                    <h4 className="font-heading font-semibold text-2xl text-center mb-6 text-oanic-dark">
+                      Market Transformation
+                    </h4>
                     <div className="grid md:grid-cols-4 gap-4 text-center mb-4">
                       <div>
                         <div className="text-2xl font-bold text-green-600 mb-1">$0.7B</div>
@@ -702,7 +724,6 @@ export default function Home() {
                     </div>
                   </div>
                 </div>
-
               </PitchSection>
 
               {/* Market Opportunity  */}
@@ -711,19 +732,24 @@ export default function Home() {
                   <div className="text-center mb-12">
                     <h2 className="font-heading font-bold text-4xl mb-4 text-gray-900">Market Opportunity</h2>
                     <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                      The AI data labeling market is experiencing explosive growth, driven by increasing AI adoption across industries
+                      The AI data labeling market is experiencing explosive growth, driven by increasing AI adoption
+                      across industries
                     </p>
                   </div>
 
                   <div className="grid md:grid-cols-2 gap-8 mb-12">
                     <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-8 border border-white/40 aspect-square flex flex-col">
-                      <h3 className="font-heading font-semibold text-xl mb-6 text-center text-gray-900">Market Growth</h3>
+                      <h3 className="font-heading font-semibold text-xl mb-6 text-center text-gray-900">
+                        Market Growth
+                      </h3>
                       <div className="flex-1 flex items-center justify-center">
                         <MarketGrowthChart />
                       </div>
                     </div>
                     <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-8 border border-white/40 aspect-square flex flex-col">
-                      <h3 className="font-heading font-semibold text-xl mb-6 text-center text-gray-900">Market Segments</h3>
+                      <h3 className="font-heading font-semibold text-xl mb-6 text-center text-gray-900">
+                        Market Segments
+                      </h3>
                       <div className="flex-1 flex items-center justify-center">
                         <MarketSegmentsPieChart />
                       </div>
@@ -732,7 +758,9 @@ export default function Home() {
 
                   <div className="mb-12">
                     <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-8 border border-white/40 max-w-2xl mx-auto">
-                      <h3 className="font-heading font-semibold text-xl mb-6 text-center text-gray-900">Geographic Distribution</h3>
+                      <h3 className="font-heading font-semibold text-xl mb-6 text-center text-gray-900">
+                        Geographic Distribution
+                      </h3>
                       <div className="h-80 flex items-center justify-center">
                         <GeographicDistributionChart />
                       </div>
@@ -741,7 +769,9 @@ export default function Home() {
 
                   <div className="grid lg:grid-cols-3 gap-8 mb-12">
                     <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 border border-white/40">
-                      <h3 className="font-heading font-semibold text-xl mb-4 text-center text-gray-900">Market Statistics</h3>
+                      <h3 className="font-heading font-semibold text-xl mb-4 text-center text-gray-900">
+                        Market Statistics
+                      </h3>
                       <div className="grid grid-cols-2 gap-6">
                         <div className="text-center">
                           <div className="text-3xl font-bold mb-1" style={{ color: "#4F6BFE" }}>
@@ -771,7 +801,9 @@ export default function Home() {
                     </div>
 
                     <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-6 border border-white/40">
-                      <h3 className="font-heading font-semibold text-xl mb-4 text-center text-gray-900">Key Market Drivers</h3>
+                      <h3 className="font-heading font-semibold text-xl mb-4 text-center text-gray-900">
+                        Key Market Drivers
+                      </h3>
                       <div className="space-y-4">
                         {[
                           { label: "Computer Vision", percentage: "45%", color: "#4F6BFE" },
@@ -808,7 +840,9 @@ export default function Home() {
 
                   <div className="mb-8">
                     <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-8 border border-white/40">
-                      <h3 className="font-heading font-semibold text-2xl mb-6 text-center text-gray-900">Projected Adoption Curve</h3>
+                      <h3 className="font-heading font-semibold text-2xl mb-6 text-center text-gray-900">
+                        Projected Adoption Curve
+                      </h3>
                       <div className="h-80 w-full">
                         <div className="relative h-full bg-gradient-to-r from-blue-50 to-indigo-50 rounded-xl p-6 overflow-hidden">
                           {/* Interactive adoption curve visualization */}
@@ -885,7 +919,13 @@ export default function Home() {
                                 >
                                   {point.value}
                                 </text>
-                                <text x={point.x} y={275} textAnchor="middle" className="text-sm font-medium" fill="#6b7280">
+                                <text
+                                  x={point.x}
+                                  y={275}
+                                  textAnchor="middle"
+                                  className="text-sm font-medium"
+                                  fill="#6b7280"
+                                >
                                   {point.year}
                                 </text>
                               </g>
@@ -893,7 +933,14 @@ export default function Home() {
 
                             {/* Y-axis labels */}
                             {["0%", "25%", "50%", "75%", "100%"].map((label, i) => (
-                              <text key={i} x="70" y={256 - i * 48} textAnchor="end" className="text-sm font-medium" fill="#6b7280">
+                              <text
+                                key={i}
+                                x="70"
+                                y={256 - i * 48}
+                                textAnchor="end"
+                                className="text-sm font-medium"
+                                fill="#6b7280"
+                              >
                                 {label}
                               </text>
                             ))}
@@ -907,7 +954,8 @@ export default function Home() {
                       </div>
                       <div className="mt-4 text-center">
                         <p className="text-sm text-gray-600">
-                          Hover over data points to see detailed projections • Based on industry research and market analysis
+                          Hover over data points to see detailed projections • Based on industry research and market
+                          analysis
                         </p>
                       </div>
                     </div>
@@ -937,8 +985,9 @@ export default function Home() {
                             <h4 className="font-bold text-xl text-gray-800">Data Labeling Services</h4>
                           </div>
                           <div className="text-4xl font-bold text-[#4F6BFE] mb-4">72%</div>
-                          <p className="text-gray-700 mb-4 text-lg">Pay-per-annotation model with enterprise contracts</p>
-
+                          <p className="text-gray-700 mb-4 text-lg">
+                            Pay-per-annotation model with enterprise contracts
+                          </p>
                         </div>
 
                         <div className="group backdrop-blur-lg bg-gradient-to-br from-purple-500/20 to-purple-500/10 rounded-2xl p-8 border border-purple-500/30 hover:border-purple-500/50 transition-all duration-300 hover:shadow-xl hover:shadow-purple-500/20">
@@ -949,8 +998,9 @@ export default function Home() {
                             <h4 className="font-bold text-xl text-gray-800">Platform Fees</h4>
                           </div>
                           <div className="text-4xl font-bold text-purple-500 mb-4">18%</div>
-                          <p className="text-gray-700 mb-4 text-lg">Transaction fees on NFT marketplace and token exchanges</p>
-
+                          <p className="text-gray-700 mb-4 text-lg">
+                            Transaction fees on NFT marketplace and token exchanges
+                          </p>
                         </div>
 
                         <div className="group backdrop-blur-lg bg-gradient-to-br from-cyan-500/20 to-cyan-500/10 rounded-2xl p-8 border border-cyan-500/30 hover:border-cyan-500/50 transition-all duration-300 hover:shadow-xl hover:shadow-cyan-500/20">
@@ -962,13 +1012,14 @@ export default function Home() {
                           </div>
                           <div className="text-4xl font-bold text-cyan-500 mb-4">10%</div>
                           <p className="text-gray-700 mb-4 text-lg">White-label solutions and API access</p>
-
                         </div>
                       </div>
                     </div>
 
                     <div className="mb-12">
-                      <h3 className="font-semibold text-3xl mb-8 text-center text-gray-800">Secondary Revenue Streams</h3>
+                      <h3 className="font-semibold text-3xl mb-8 text-center text-gray-800">
+                        Secondary Revenue Streams
+                      </h3>
                       <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
                         <div className="backdrop-blur-lg bg-gradient-to-br from-gray-100/80 to-white/60 rounded-xl p-6 border border-white/40 hover:border-[#4F6BFE]/30 transition-all duration-300 hover:shadow-lg">
                           <div className="flex items-center gap-3 mb-4">
@@ -1076,33 +1127,37 @@ export default function Home() {
                     </div>
                   </div>
                 </div>
-
-
               </PitchSection>
 
               {/* Competitive Analysis */}
               <PitchSection>
-                <div className="backdrop-blur-xl bg-white/70 rounded-3xl p-8 border border-white/20 shadow-xl">
-                  <div className="text-center mb-12">
-                    <h2 className="font-heading font-bold text-4xl text-oanic-dark mb-4">Competitive Analysis</h2>
-                    <p className="text-xl text-oanic-gray max-w-3xl mx-auto">
+                <div className="backdrop-blur-xl bg-white/70 rounded-3xl p-6 sm:p-8 border border-white/20 shadow-xl mb-8 sm:mb-12 md:mb-16">
+                  <div className="text-center mb-8 sm:mb-12">
+                    <h2 className="font-heading font-bold text-2xl sm:text-3xl lg:text-4xl text-oanic-dark mb-4">
+                      Competitive Analysis
+                    </h2>
+                    <p className="text-lg sm:text-xl text-oanic-gray max-w-3xl mx-auto">
                       OanicAI's unique blockchain-powered approach delivers superior results compared to traditional
                       platforms
                     </p>
                   </div>
-                  <CompetitiveAnalysisTable />
-                  <div className="mt-12 grid md:grid-cols-3 gap-8">
-                    <div className="text-center p-6 backdrop-blur-lg bg-oanic-primary/10 rounded-xl border border-oanic-primary/20">
-                      <h3 className="font-heading font-bold text-3xl text-oanic-primary mb-2">70%</h3>
-                      <p className="text-oanic-gray">Cost Reduction vs Competitors</p>
+                  <div className="overflow-x-auto min-w-0 mb-8 sm:mb-12">
+                    <div className="min-w-[800px]">
+                      <CompetitiveAnalysisTable />
                     </div>
-                    <div className="text-center p-6 backdrop-blur-lg bg-oanic-accent/10 rounded-xl border border-oanic-accent/20">
-                      <h3 className="font-heading font-bold text-3xl text-oanic-accent mb-2">5x</h3>
-                      <p className="text-oanic-gray">Faster Turnaround Time</p>
+                  </div>
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8">
+                    <div className="text-center p-4 sm:p-6 backdrop-blur-lg bg-oanic-primary/10 rounded-xl border border-oanic-primary/20">
+                      <h3 className="font-heading font-bold text-2xl sm:text-3xl text-oanic-primary mb-2">70%</h3>
+                      <p className="text-oanic-gray text-sm sm:text-base">Cost Reduction vs Competitors</p>
                     </div>
-                    <div className="text-center p-6 backdrop-blur-lg bg-oanic-primary/10 rounded-xl border border-oanic-primary/20">
-                      <h3 className="font-heading font-bold text-3xl text-oanic-primary mb-2">98.7%</h3>
-                      <p className="text-oanic-gray">Accuracy Rate Achievement</p>
+                    <div className="text-center p-4 sm:p-6 backdrop-blur-lg bg-oanic-accent/10 rounded-xl border border-oanic-accent/20">
+                      <h3 className="font-heading font-bold text-2xl sm:text-3xl text-oanic-accent mb-2">5x</h3>
+                      <p className="text-oanic-gray text-sm sm:text-base">Faster Turnaround Time</p>
+                    </div>
+                    <div className="text-center p-4 sm:p-6 backdrop-blur-lg bg-oanic-primary/10 rounded-xl border border-oanic-primary/20">
+                      <h3 className="font-heading font-bold text-2xl sm:text-3xl text-oanic-primary mb-2">98.7%</h3>
+                      <p className="text-oanic-gray text-sm sm:text-base">Accuracy Rate Achievement</p>
                     </div>
                   </div>
                 </div>
@@ -1192,12 +1247,10 @@ export default function Home() {
                     <h2 className="font-heading font-bold text-4xl text-gray-900 mb-4 bg-gradient-to-r from-[#4F6BFE] to-[#7C3AED] bg-clip-text text-transparent">
                       Go to Market Strategy
                     </h2>
-
                   </div>
 
                   <div className="mb-16">
                     <div className="text-center mb-8">
-
                       <p className="text-lg text-gray-600">
                         Our team's successful project portfolio demonstrates execution excellence
                       </p>
@@ -1209,37 +1262,29 @@ export default function Home() {
                           name: "ThePearAI",
                           description: "AI-powered development assistant with 50K+ active users",
                           metrics: "50K+ Users",
-
                         },
                         {
                           name: "Dino",
                           description: "Blockchain gaming platform with NFT marketplace integration",
                           metrics: "$2M+ Volume",
-
-
                         },
                         {
                           name: "Voltino",
                           description: "Energy trading platform using smart contract automation",
                           metrics: "100+ Partners",
-
-
                         },
                       ].map((project, index) => (
                         <div
                           key={index}
                           className="group relative overflow-hidden backdrop-blur-lg bg-white/70 rounded-2xl p-6 border border-white/40 shadow-lg hover:shadow-2xl transition-all duration-500 hover:scale-105 cursor-pointer"
                         >
-
                           <div className="relative z-10">
                             <div className="flex items-center justify-between mb-4">
                               <h4 className="font-heading font-bold text-xl text-gray-900">{project.name}</h4>
-
                             </div>
                             <p className="text-gray-600 mb-4 leading-relaxed">{project.description}</p>
                             <div className="flex items-center justify-between">
                               <span className="text-2xl font-bold text-[#4F6BFE]">{project.metrics}</span>
-
                             </div>
                           </div>
                         </div>
@@ -1311,7 +1356,9 @@ export default function Home() {
                                     <span className="text-lg">{item.title.split(" ")[0]}</span>
                                   </div>
                                 </div>
-                                <h4 className="font-heading font-bold text-xl text-gray-900 mb-2">{item.title.substring(2)}</h4>
+                                <h4 className="font-heading font-bold text-xl text-gray-900 mb-2">
+                                  {item.title.substring(2)}
+                                </h4>
                                 <p className="text-[#4F6BFE] font-semibold text-sm mb-3">{item.subtitle}</p>
                                 <p className="text-gray-600 leading-relaxed">{item.desc}</p>
                               </div>
@@ -1320,9 +1367,6 @@ export default function Home() {
                         </div>
                       ))}
                     </div>
-
-
-
                   </div>
                 </div>
               </PitchSection>
@@ -1353,14 +1397,16 @@ export default function Home() {
                         </div>
                       </div>
                       <p className="text-gray-700 text-sm leading-relaxed mb-3">
-                        Crypto industry veteran since 2020 with proven track record in launching successful AI projects. Founded
-                        ThePearAI and serves on advisory boards for Dino and Voltino.
+                        Crypto industry veteran since 2020 with proven track record in launching successful AI projects.
+                        Founded ThePearAI and serves on advisory boards for Dino and Voltino.
                       </p>
                       <div className="flex flex-wrap gap-2">
                         <span className="px-3 py-1 bg-[#4F6BFE]/10 text-[#4F6BFE] rounded-full text-xs font-medium">
                           Crypto Expert
                         </span>
-                        <span className="px-3 py-1 bg-[#4F6BFE]/10 text-[#4F6BFE] rounded-full text-xs font-medium">AI Pioneer</span>
+                        <span className="px-3 py-1 bg-[#4F6BFE]/10 text-[#4F6BFE] rounded-full text-xs font-medium">
+                          AI Pioneer
+                        </span>
                         <span className="px-3 py-1 bg-[#4F6BFE]/10 text-[#4F6BFE] rounded-full text-xs font-medium">
                           Strategic Advisor
                         </span>
@@ -1380,15 +1426,19 @@ export default function Home() {
                         </div>
                       </div>
                       <p className="text-gray-700 text-sm leading-relaxed mb-3">
-                        5+ years of industry experience with expertise in full-stack development and AI integration. Led development
-                        teams on multiple successful projects with proven delivery track record.
+                        5+ years of industry experience with expertise in full-stack development and AI integration. Led
+                        development teams on multiple successful projects with proven delivery track record.
                       </p>
                       <div className="flex flex-wrap gap-2">
-                        <span className="px-3 py-1 bg-[#4F6BFE]/10 text-[#4F6BFE] rounded-full text-xs font-medium">Full-Stack</span>
+                        <span className="px-3 py-1 bg-[#4F6BFE]/10 text-[#4F6BFE] rounded-full text-xs font-medium">
+                          Full-Stack
+                        </span>
                         <span className="px-3 py-1 bg-[#4F6BFE]/10 text-[#4F6BFE] rounded-full text-xs font-medium">
                           AI Integration
                         </span>
-                        <span className="px-3 py-1 bg-[#4F6BFE]/10 text-[#4F6BFE] rounded-full text-xs font-medium">Team Lead</span>
+                        <span className="px-3 py-1 bg-[#4F6BFE]/10 text-[#4F6BFE] rounded-full text-xs font-medium">
+                          Team Lead
+                        </span>
                       </div>
                     </div>
                   </div>
@@ -1435,10 +1485,12 @@ export default function Home() {
                             <span className="w-2 h-2 bg-[#4F6BFE] rounded-full mr-3"></span>Ex-Head of Data at Uber
                           </li>
                           <li className="flex items-center">
-                            <span className="w-2 h-2 bg-[#4F6BFE] rounded-full mr-3"></span>Blockchain expert from Ethereum Foundation
+                            <span className="w-2 h-2 bg-[#4F6BFE] rounded-full mr-3"></span>Blockchain expert from
+                            Ethereum Foundation
                           </li>
                           <li className="flex items-center">
-                            <span className="w-2 h-2 bg-[#4F6BFE] rounded-full mr-3"></span>Enterprise sales leader from Salesforce
+                            <span className="w-2 h-2 bg-[#4F6BFE] rounded-full mr-3"></span>Enterprise sales leader from
+                            Salesforce
                           </li>
                         </ul>
                       </div>
@@ -1455,7 +1507,8 @@ export default function Home() {
                             <span className="w-2 h-2 bg-[#4F6BFE] rounded-full mr-3"></span>Web3 fund managers
                           </li>
                           <li className="flex items-center">
-                            <span className="w-2 h-2 bg-[#4F6BFE] rounded-full mr-3"></span>Enterprise customer champions
+                            <span className="w-2 h-2 bg-[#4F6BFE] rounded-full mr-3"></span>Enterprise customer
+                            champions
                           </li>
                         </ul>
                       </div>
@@ -1466,14 +1519,14 @@ export default function Home() {
 
               {/* Next steps */}
               <PitchSection>
-                <div className="backdrop-blur-xl bg-white/70 rounded-3xl p-8 border border-white/20 shadow-xl">
+                <div className="backdrop-blur-xl bg-white/70 rounded-3xl p-6 sm:p-8 border border-white/20 shadow-xl mb-8 sm:mb-12 md:mb-16">
                   <div className="text-center mb-12">
                     <h2 className="font-bold text-4xl text-gray-900 mb-4 bg-gradient-to-r from-[#4F6BFE] to-[#7C3AED] bg-clip-text text-transparent">
                       Next Steps
                     </h2>
                     <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                      Join the Future of AI Data Labeling. Be part of the revolution that's transforming how enterprises handle AI
-                      training data
+                      Join the Future of AI Data Labeling. Be part of the revolution that's transforming how enterprises
+                      handle AI training data
                     </p>
                   </div>
 
@@ -1483,8 +1536,8 @@ export default function Home() {
                     <div className="backdrop-blur-lg bg-gradient-to-br from-[#4F6BFE]/10 to-white/50 rounded-2xl p-8 border border-[#4F6BFE]/20 hover:shadow-xl transition-all duration-300">
                       <h3 className="font-semibold text-2xl text-gray-900 mb-4">Investment Opportunity</h3>
                       <p className="text-gray-700 mb-6 leading-relaxed">
-                        Join our Series A round and be part of the $5B AI training data market revolution. Partner with us to
-                        transform the future of AI development.
+                        Join our Series A round and be part of the $5B AI training data market revolution. Partner with
+                        us to transform the future of AI development.
                       </p>
                       <a
                         href="mailto:info@authornate.com?subject=Investment Inquiry - OanicAI"
@@ -1498,8 +1551,8 @@ export default function Home() {
                     <div className="backdrop-blur-lg bg-gradient-to-br from-[#4F6BFE]/10 to-white/50 rounded-2xl p-8 border border-[#4F6BFE]/20 hover:shadow-xl transition-all duration-300">
                       <h3 className="font-semibold text-2xl text-gray-900 mb-4">Strategic Partnership</h3>
                       <p className="text-gray-700 mb-6 leading-relaxed">
-                        Explore collaboration opportunities and integrate OanicAI into your AI workflow. Let's build the future
-                        together.
+                        Explore collaboration opportunities and integrate OanicAI into your AI workflow. Let's build the
+                        future together.
                       </p>
                       <a
                         href="mailto:info@authornate.com?subject=Partnership Inquiry - OanicAI"
@@ -1509,15 +1562,15 @@ export default function Home() {
                       </a>
                     </div>
                   </div>
-
                 </div>
-                <div className="backdrop-blur-xl bg-gradient-to-br from-blue-50/80 to-indigo-50/80 rounded-3xl p-8 border border-white/30 shadow-xl">
-
+                <div className="backdrop-blur-xl bg-gradient-to-br from-blue-50/80 to-indigo-50/80 rounded-3xl p-6 sm:p-8 border border-white/30 shadow-xl mb-16 sm:mb-20 md:mb-24">
                   {/* Social Media & Contact */}
                   <div className="text-center mb-12">
                     <div className="backdrop-blur-lg bg-white/50 rounded-2xl p-8 border border-white/40 mb-8">
                       <h3 className="font-heading font-semibold text-2xl text-oanic-dark mb-4">Stay Connected</h3>
-                      <p className="text-oanic-gray mb-6">Follow our journey and get the latest updates on our progress</p>
+                      <p className="text-oanic-gray mb-6">
+                        Follow our journey and get the latest updates on our progress
+                      </p>
 
                       {/* Social Links */}
                       <div className="flex justify-center items-center gap-4 flex-wrap">
@@ -1532,8 +1585,6 @@ export default function Home() {
                           </svg>
                           <span className="font-medium">X (Twitter)</span>
                         </a>
-
-
 
                         <a
                           href="https://discord.com/invite/Wn3xcgrcX5"
@@ -1554,7 +1605,7 @@ export default function Home() {
                           className="flex items-center gap-2 px-4 py-2 bg-white/60 backdrop-blur-sm border border-white/40 rounded-xl hover:bg-white/80 transition-all duration-300 text-oanic-dark"
                         >
                           <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z" />
+                            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419-.0190 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1568 2.4189Z" />
                           </svg>
                           <span className="font-medium">Telegram</span>
                         </a>
@@ -1578,14 +1629,12 @@ export default function Home() {
 
                   {/* Final CTA */}
                   <div className="text-center">
-
-
-                    <p className="text-oanic-gray text-sm">© 2025 OanicAI. Revolutionizing AI Data Labeling for the Future.</p>
+                    <p className="text-oanic-gray text-xs sm:text-sm">
+                      © 2025 OanicAI. Revolutionizing AI Data Labeling for the Future.
+                    </p>
                   </div>
                 </div>
               </PitchSection>
-
-
             </VerticalSectionContainer>
           </div>
         </main>
