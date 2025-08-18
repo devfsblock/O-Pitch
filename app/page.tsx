@@ -764,7 +764,7 @@ export default function Home() {
                           <div className="text-3xl font-bold mb-1" style={{ color: "#4F6BFE" }}>
                             350M
                           </div>
-                          <div className="text-gray-600 text-sm">Annotated Datasets</div>
+                          <div className="text-gray-600 text-sm">Annotated Datasets</div> run dev
                         </div>
                         <div className="text-center">
                           <div className="text-3xl font-bold mb-1" style={{ color: "#4F6BFE" }}>
@@ -1120,38 +1120,564 @@ export default function Home() {
               </PitchSection>
 
               {/* Competitive Analysis */}
-              {/* <PitchSection>
-                <div className="backdrop-blur-xl bg-white/70 rounded-3xl p-6 sm:p-8 border border-white/20 shadow-xl mb-8 sm:mb-12 md:mb-16">
-                  <div className="text-center mb-8 sm:mb-12">
-                    <h2 className="font-heading font-bold text-2xl sm:text-3xl lg:text-4xl text-oanic-dark mb-4">
-                      Competitive Analysis
-                    </h2>
-                    <p className="text-lg sm:text-xl text-oanic-gray max-w-3xl mx-auto">
-                      OanicAI's unique blockchain-powered approach delivers superior results compared to traditional
-                      platforms
-                    </p>
-                  </div>
-                  <div className="overflow-x-auto min-w-0 mb-8 sm:mb-12">
-                    <div className="min-w-[800px]">
-                      <CompetitiveAnalysisTable />
-                    </div>
-                  </div>
-                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8">
-                    <div className="text-center p-4 sm:p-6 backdrop-blur-lg bg-oanic-primary/10 rounded-xl border border-oanic-primary/20">
-                      <h3 className="font-heading font-bold text-2xl sm:text-3xl text-oanic-primary mb-2">70%</h3>
-                      <p className="text-oanic-gray text-sm sm:text-base">Cost Reduction vs Competitors</p>
-                    </div>
-                    <div className="text-center p-4 sm:p-6 backdrop-blur-lg bg-oanic-accent/10 rounded-xl border border-oanic-accent/20">
-                      <h3 className="font-heading font-bold text-2xl sm:text-3xl text-oanic-accent mb-2">5x</h3>
-                      <p className="text-oanic-gray text-sm sm:text-base">Faster Turnaround Time</p>
-                    </div>
-                    <div className="text-center p-4 sm:p-6 backdrop-blur-lg bg-oanic-primary/10 rounded-xl border border-oanic-primary/20">
-                      <h3 className="font-heading font-bold text-2xl sm:text-3xl text-oanic-primary mb-2">98.7%</h3>
-                      <p className="text-oanic-gray text-sm sm:text-base">Accuracy Rate Achievement</p>
-                    </div>
-                  </div>
-                </div>
-              </PitchSection> */}
+              <PitchSection>
+            <div className="mb-16">
+  <div className="text-center mb-12">
+    <h3 className="font-heading font-bold text-3xl text-gray-900 mb-4 bg-gradient-to-r from-[#4F6BFE] to-[#7C3AED] bg-clip-text text-transparent">
+      Competitive Analysis
+    </h3>
+    <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+      A comprehensive comparison showcasing OanicAI's unique edge in decentralization, tokenized incentives, and scalable freelance labeling—where others fall short.
+    </p>
+  </div>
+
+  {/* <CHANGE> Restructured table layout for better mobile visibility with split layout */}
+  <div className="bg-white/80 backdrop-blur-lg rounded-2xl border border-white/50 shadow-lg overflow-hidden">
+    {/* Mobile Layout - Split View */}
+    <div className="block lg:hidden">
+      <div className="flex">
+        {/* Fixed First Column */}
+        <div className="flex-shrink-0 w-48 border-r border-gray-200">
+          <div className="bg-gray-50 p-3 border-b-2 border-gray-200">
+            <div className="font-heading font-bold text-sm text-gray-900">Enterprise Capabilities</div>
+          </div>
+          
+          {/* Core Platform Capabilities */}
+          <div className="bg-gray-50/50 p-2 border-b border-gray-100">
+            <div className="font-heading font-bold text-xs text-gray-800">Core Platform</div>
+          </div>
+          <div className="p-3 border-b border-gray-100 text-xs text-gray-700">
+            Freelance Data Labeling Ecosystem <span className="text-[#4F6BFE]">★</span>
+          </div>
+          <div className="p-3 border-b border-gray-100 text-xs text-gray-700">
+            AI-Augmented Annotation Suite
+          </div>
+          <div className="p-3 border-b border-gray-100 text-xs text-gray-700">
+            Decentralized Workforce Architecture <span className="text-[#4F6BFE]">★</span>
+          </div>
+          
+          {/* Quality Assurance */}
+          <div className="bg-gray-50/50 p-2 border-b border-gray-100">
+            <div className="font-heading font-bold text-xs text-gray-800">Quality Assurance</div>
+          </div>
+          <div className="p-3 border-b border-gray-100 text-xs text-gray-700">
+            Multi-tier Validation Protocol
+          </div>
+          
+          {/* Business Model */}
+          <div className="bg-gray-50/50 p-2 border-b border-gray-100">
+            <div className="font-heading font-bold text-xs text-gray-800">Business Model</div>
+          </div>
+          <div className="p-3 border-b border-gray-100 text-xs text-gray-700">
+            Tokenized Incentive Ecosystem
+          </div>
+          <div className="p-3 border-b border-gray-100 text-xs text-gray-700">
+            Learn-to-Earn Certification <span className="text-[#4F6BFE]">★</span>
+          </div>
+          <div className="p-3 border-b border-gray-100 text-xs text-gray-700">
+            NFT Dataset Marketplace <span className="text-[#4F6BFE]">★</span>
+          </div>
+        </div>
+        
+        {/* Scrollable Competitors */}
+        <div className="flex-1 overflow-x-auto" style={{ WebkitOverflowScrolling: 'touch' }}>
+          <div className="min-w-[600px]">
+            {/* Header */}
+            <div className="flex bg-gray-50 border-b-2 border-gray-200">
+              <div className="flex-1 p-3 text-center font-heading font-bold text-[#4F6BFE] text-sm border-r border-gray-200">OanicAI</div>
+              <div className="flex-1 p-3 text-center font-heading font-semibold text-gray-700 text-sm border-r border-gray-200">Labelbox</div>
+              <div className="flex-1 p-3 text-center font-heading font-semibold text-gray-700 text-sm border-r border-gray-200">Scale AI</div>
+              <div className="flex-1 p-3 text-center font-heading font-semibold text-gray-700 text-sm border-r border-gray-200">Kotwel</div>
+              <div className="flex-1 p-3 text-center font-heading font-semibold text-gray-700 text-sm border-r border-gray-200">Codatta</div>
+              <div className="flex-1 p-3 text-center font-heading font-semibold text-gray-700 text-sm">Kaggle</div>
+            </div>
+            
+            {/* Section Spacer */}
+            <div className="h-8 bg-gray-50/50"></div>
+            
+            {/* Core Platform Rows */}
+            <div className="flex border-b border-gray-100">
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800">✓</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-yellow-100 text-yellow-800">Limited</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-yellow-100 text-yellow-800">Limited</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800">✓</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-yellow-100 text-yellow-800">Limited</span>
+              </div>
+              <div className="flex-1 p-3 text-center">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">✗</span>
+              </div>
+            </div>
+            
+            <div className="flex border-b border-gray-100">
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800">✓</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800">✓</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800">✓</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-yellow-100 text-yellow-800">Limited</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-yellow-100 text-yellow-800">Limited</span>
+              </div>
+              <div className="flex-1 p-3 text-center">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">✗</span>
+              </div>
+            </div>
+            
+            <div className="flex border-b border-gray-100">
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800">✓</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">✗</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">✗</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">✗</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">✗</span>
+              </div>
+              <div className="flex-1 p-3 text-center">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">✗</span>
+              </div>
+            </div>
+            
+            {/* Section Spacer */}
+            <div className="h-8 bg-gray-50/50"></div>
+            
+            {/* Quality Assurance Row */}
+            <div className="flex border-b border-gray-100">
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800">✓</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-yellow-100 text-yellow-800">Limited</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-yellow-100 text-yellow-800">Limited</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800">✓</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-yellow-100 text-yellow-800">Limited</span>
+              </div>
+              <div className="flex-1 p-3 text-center">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">✗</span>
+              </div>
+            </div>
+            
+            {/* Section Spacer */}
+            <div className="h-8 bg-gray-50/50"></div>
+            
+            {/* Business Model Rows */}
+            <div className="flex border-b border-gray-100">
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800">✓</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">✗</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">✗</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">✗</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">✗</span>
+              </div>
+              <div className="flex-1 p-3 text-center">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">✗</span>
+              </div>
+            </div>
+            
+            <div className="flex border-b border-gray-100">
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800">✓</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">✗</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">✗</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">✗</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">✗</span>
+              </div>
+              <div className="flex-1 p-3 text-center">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">✗</span>
+              </div>
+            </div>
+            
+            <div className="flex border-b border-gray-100">
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800">✓</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">✗</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">✗</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">✗</span>
+              </div>
+              <div className="flex-1 p-3 text-center border-r border-gray-200">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-yellow-100 text-yellow-800">Limited</span>
+              </div>
+              <div className="flex-1 p-3 text-center">
+                <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">✗</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div className="p-4 text-center text-sm text-gray-500">
+        ← Swipe right to compare all competitors →
+      </div>
+    </div>
+
+    {/* Desktop Layout - Original Table */}
+    <div className="hidden lg:block overflow-x-auto">
+      <table className="w-full min-w-[900px]">
+        <thead>
+          <tr className="border-b-2 border-gray-200">
+            <th className="text-left py-4 px-4 font-heading font-bold text-gray-900 min-w-[220px]">
+              Enterprise Capabilities
+            </th>
+            <th className="text-center py-4 px-3 font-heading font-bold text-[#4F6BFE] min-w-[120px]">
+              OanicAI
+            </th>
+            <th className="text-center py-4 px-3 font-heading font-semibold text-gray-700 min-w-[120px]">
+              Labelbox
+            </th>
+            <th className="text-center py-4 px-3 font-heading font-semibold text-gray-700 min-w-[120px]">
+              Scale AI
+            </th>
+            <th className="text-center py-4 px-3 font-heading font-semibold text-gray-700 min-w-[120px]">
+              Kotwel
+            </th>
+            <th className="text-center py-4 px-3 font-heading font-semibold text-gray-700 min-w-[120px]">
+              Codatta
+            </th>
+            <th className="text-center py-4 px-3 font-heading font-semibold text-gray-700 min-w-[120px]">
+              Kaggle
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+               {/* Core Platform Capabilities Section */}
+          <tr className="bg-gray-50/50">
+            <td colSpan={7} className="py-3 px-3 font-heading font-bold text-gray-800 text-sm">
+              Core Platform Capabilities
+            </td>
+          </tr>
+          <tr className="border-b border-gray-100 hover:bg-blue-50/30 transition-colors">
+            <td className="py-3 px-3 text-gray-700">
+              Freelance Data Labeling Ecosystem
+              <span className="text-[#4F6BFE] ml-1">★</span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800">
+                ✓
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-yellow-100 text-yellow-800">
+                Limited
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-yellow-100 text-yellow-800">
+                Limited
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800">
+                ✓
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-yellow-100 text-yellow-800">
+                Limited
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">
+                ✗
+              </span>
+            </td>
+          </tr>
+          <tr className="border-b border-gray-100 hover:bg-blue-50/30 transition-colors">
+            <td className="py-3 px-3 text-gray-700">AI-Augmented Annotation Suite</td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800">
+                ✓
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800">
+                ✓
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800">
+                ✓
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-yellow-100 text-yellow-800">
+                Limited
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-yellow-100 text-yellow-800">
+                Limited
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">
+                ✗
+              </span>
+            </td>
+          </tr>
+          <tr className="border-b border-gray-100 hover:bg-blue-50/30 transition-colors">
+            <td className="py-3 px-3 text-gray-700">
+              Decentralized Workforce Architecture
+              <span className="text-[#4F6BFE] ml-1">★</span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800">
+                ✓
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">
+                ✗
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">
+                ✗
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">
+                ✗
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">
+                ✗
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">
+                ✗
+              </span>
+            </td>
+          </tr>
+
+          {/* Quality Assurance & Governance Section */}
+          <tr className="bg-gray-50/50">
+            <td colSpan={7} className="py-3 px-3 font-heading font-bold text-gray-800 text-sm">
+              Quality Assurance & Governance
+            </td>
+          </tr>
+          <tr className="border-b border-gray-100 hover:bg-blue-50/30 transition-colors">
+            <td className="py-3 px-3 text-gray-700">Multi-tier Validation Protocol</td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800">
+                ✓
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-yellow-100 text-yellow-800">
+                Limited
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-yellow-100 text-yellow-800">
+                Limited
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800">
+                ✓
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-yellow-100 text-yellow-800">
+                Limited
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">
+                ✗
+              </span>
+            </td>
+          </tr>
+
+          {/* Business Model Innovation Section */}
+          <tr className="bg-gray-50/50">
+            <td colSpan={7} className="py-3 px-3 font-heading font-bold text-gray-800 text-sm">
+              Business Model Innovation
+            </td>
+          </tr>
+          <tr className="border-b border-gray-100 hover:bg-blue-50/30 transition-colors">
+            <td className="py-3 px-3 text-gray-700">Tokenized Incentive Ecosystem</td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800">
+                ✓
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">
+                ✗
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">
+                ✗
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">
+                ✗
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">
+                ✗
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">
+                ✗
+              </span>
+            </td>
+          </tr>
+          <tr className="border-b border-gray-100 hover:bg-blue-50/30 transition-colors">
+            <td className="py-3 px-3 text-gray-700">
+              Learn-to-Earn Certification Pathway
+              <span className="text-[#4F6BFE] ml-1">★</span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800">
+                ✓
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">
+                ✗
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">
+                ✗
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">
+                ✗
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">
+                ✗
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">
+                ✗
+              </span>
+            </td>
+          </tr>
+          <tr className="border-b border-gray-100 hover:bg-blue-50/30 transition-colors">
+            <td className="py-3 px-3 text-gray-700">
+              NFT Dataset Marketplace
+              <span className="text-[#4F6BFE] ml-1">★</span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800">
+                ✓
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">
+                ✗
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">
+                ✗
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">
+                ✗
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-yellow-100 text-yellow-800">
+                Limited
+              </span>
+            </td>
+            <td className="py-3 px-3 text-center">
+              <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">
+                ✗
+              </span>
+            </td>
+          </tr>
+
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  {/* Legend */}
+  <div className="mt-6 flex flex-wrap gap-4 justify-center text-sm">
+    <div className="flex items-center gap-2">
+      <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800">
+        ✓
+      </span>
+      <span className="text-gray-600">Comprehensive</span>
+    </div>
+    <div className="flex items-center gap-2">
+      <span className="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-yellow-100 text-yellow-800">
+        Limited
+      </span>
+      <span className="text-gray-600">Partial implementation</span>
+    </div>
+    <div className="flex items-center gap-2">
+      <span className="text-[#4F6BFE]">★</span>
+      <span className="text-gray-600">Market Differentiator</span>
+    </div>
+  </div>
+</div>
+              </PitchSection> 
 
               {/* Financial Projections */}
               {/* <PitchSection className="items-start justify-start min-h-0">
@@ -1232,7 +1758,7 @@ export default function Home() {
 
               {/* Roadmap */}
               <PitchSection>
-                <div className="backdrop-blur-xl bg-gradient-to-br from-blue-50/80 to-cyan-50/80 rounded-3xl p-8 border border-white/30 shadow-xl">
+                  <div className="backdrop-blur-xl bg-gradient-to-br from-blue-50/80 to-cyan-50/80 rounded-3xl p-8 border border-white/30 shadow-xl">
                   <div className="text-center mb-2">
                     <h2 className="font-heading font-bold text-4xl text-gray-900 mb-4 bg-gradient-to-r from-[#4F6BFE] to-[#7C3AED] bg-clip-text text-transparent">
                       Go to Market Strategy
@@ -1259,7 +1785,7 @@ export default function Home() {
                           metrics: "$2M+ Volume",
                         },
                         {
-                          name: "Voltino",
+                          name: "Volt inu",
                           description: "Energy trading platform using smart contract automation",
                           metrics: "100+ Partners",
                         },
@@ -1299,31 +1825,38 @@ export default function Home() {
                       {[
                         {
                           phase: "Q1 2025",
-                                                   title: "🚀 Platform Genesis",
-                          subtitle: "Foundation & Launch",
-                          desc: "Core labeling platform with blockchain integration and initial user onboarding",
+                          title: "🏗️ Foundation & Infrastructure",
+                          subtitle: "Platform Genesis",
+                          desc: "Developing the core platform to redefine data labeling from the ground up. Laying a future-ready foundation focused on scalability, security, and next-gen data operations.",
                           position: "left",
                         },
                         {
                           phase: "Q2 2025",
-                          title: "🧠 AI Revolution",
-                          subtitle: "Intelligence Layer",
-                          desc: "Advanced AI pre-labeling, quality scoring, and automated workflow optimization",
+                          title: "🤖 AI-Powered Labeling & Efficiency Layer",
+                          subtitle: "Intelligence Revolution",
+                          desc: "Augment labeling with smart AI modules to boost performance. Integrating AI to accelerate labeling, improve accuracy, and reduce manual workload.",
                           position: "right",
                         },
                         {
                           phase: "Q3 2025",
-                          title: "💎 Token Economy",
-                          subtitle: "Ecosystem Launch",
-                          desc: "$OANIC token launch with staking rewards, governance, and community incentives",
+                          title: "⛓️ Blockchain Integration & Tokenization",
+                          subtitle: "Token Economy Launch",
+                          desc: "Establish a transparent and decentralized incentive model. Rolling out blockchain infrastructure, contributor rewards, and on-chain governance.",
                           position: "left",
                         },
                         {
                           phase: "Q4 2025",
-                          title: "🏢 Enterprise Scale",
+                          title: "🏢 Enterprise APIs & White-Label Ecosystem",
                           subtitle: "B2B Expansion",
-                          desc: "Enterprise APIs, white-label solutions, and strategic partnership integrations",
+                          desc: "Monetize the platform with B2B integrations and branding. Unlocking enterprise access via APIs, SDKs, and branded deployment solutions.",
                           position: "right",
+                        },
+                        {
+                          phase: "Q1 2026",
+                          title: "🌍 Global Expansion & Community Growth",
+                          subtitle: "Worldwide Scale",
+                          desc: "Scale the ecosystem through localization and open innovation. Expanding globally with multilingual support, regional partners, and contributor education.",
+                          position: "left",
                         },
                       ].map((item, index) => (
                         <div
@@ -1342,9 +1875,7 @@ export default function Home() {
                                   <span className="px-3 py-1 bg-gradient-to-r from-[#4F6BFE] to-[#7C3AED] text-white text-sm font-semibold rounded-full">
                                     {item.phase}
                                   </span>
-                                  <div className="w-8 h-8 rounded-full bg-gradient-to-r from-[#4F6BFE]/20 to-[#7C3AED]/20 flex items-center justify-center group-hover:rotate-12 transition-transform duration-500">
-                                    <span className="text-lg">{item.title.split(" ")[0]}</span>
-                                  </div>
+                                 
                                 </div>
                                 <h4 className="font-heading font-bold text-xl text-gray-900 mb-2">
                                   {item.title.substring(2)}

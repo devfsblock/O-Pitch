@@ -8,7 +8,7 @@ const competitorData = [
     oanic: true,
     labelbox: false,
     scaleai: false,
-    kotwel: false,
+
     codatta: true, // Added Codatta with learn-to-earn capabilities
   },
   {
@@ -16,7 +16,7 @@ const competitorData = [
     oanic: true,
     labelbox: false,
     scaleai: false,
-    kotwel: false,
+  
     codatta: true, // Added Codatta with blockchain integration
   },
   {
@@ -24,7 +24,7 @@ const competitorData = [
     oanic: true,
     labelbox: true,
     scaleai: true,
-    kotwel: false,
+  
     codatta: true, // Added Codatta with validation features
   },
   {
@@ -32,7 +32,7 @@ const competitorData = [
     oanic: true,
     labelbox: false,
     scaleai: false,
-    kotwel: false,
+   
     codatta: false, // Added Codatta without NFT datasets
   },
   {
@@ -40,7 +40,7 @@ const competitorData = [
     oanic: true,
     labelbox: false,
     scaleai: false,
-    kotwel: false,
+
     codatta: true, // Added Codatta with token rewards
   },
   {
@@ -48,7 +48,7 @@ const competitorData = [
     oanic: true,
     labelbox: true,
     scaleai: true,
-    kotwel: true,
+   
     codatta: false, // Added Codatta without AI-powered matching
   },
   {
@@ -56,7 +56,7 @@ const competitorData = [
     oanic: true,
     labelbox: true,
     scaleai: true,
-    kotwel: true,
+   
     codatta: true, // Added Codatta with quality assurance
   },
   {
@@ -64,7 +64,7 @@ const competitorData = [
     oanic: "70%",
     labelbox: "30%",
     scaleai: "25%",
-    kotwel: "40%",
+   
     codatta: "45%", // Added Codatta cost reduction estimate
   },
   {
@@ -72,7 +72,7 @@ const competitorData = [
     oanic: "98.7%",
     labelbox: "95%",
     scaleai: "97%",
-    kotwel: "92%",
+    
     codatta: "88%", // Added Codatta accuracy rate
   },
 ]
@@ -103,7 +103,6 @@ export function CompetitiveAnalysisTable() {
             </th>
             <th className="text-center p-4 font-heading font-semibold text-gray-700">Labelbox</th>
             <th className="text-center p-4 font-heading font-semibold text-gray-700">Scale AI</th>
-            <th className="text-center p-4 font-heading font-semibold text-gray-700">Kotwel</th>
             <th className="text-center p-4 font-heading font-semibold text-gray-700">Codatta</th>
           </tr>
         </thead>
@@ -114,7 +113,7 @@ export function CompetitiveAnalysisTable() {
               <td className="p-4 text-center bg-oanic-primary/5">{renderCell(row.oanic, true)}</td>
               <td className="p-4 text-center">{renderCell(row.labelbox)}</td>
               <td className="p-4 text-center">{renderCell(row.scaleai)}</td>
-              <td className="p-4 text-center">{renderCell(row.kotwel)}</td>
+              
               <td className="p-4 text-center">{renderCell(row.codatta)}</td>
             </tr>
           ))}
