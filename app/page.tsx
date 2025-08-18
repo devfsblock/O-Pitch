@@ -1130,7 +1130,7 @@ export default function Home() {
               </PitchSection>
 
               {/* Competitive Analysis */}
-              <PitchSection>
+              {/* <PitchSection>
                 <div className="backdrop-blur-xl bg-white/70 rounded-3xl p-6 sm:p-8 border border-white/20 shadow-xl mb-8 sm:mb-12 md:mb-16">
                   <div className="text-center mb-8 sm:mb-12">
                     <h2 className="font-heading font-bold text-2xl sm:text-3xl lg:text-4xl text-oanic-dark mb-4">
@@ -1161,7 +1161,7 @@ export default function Home() {
                     </div>
                   </div>
                 </div>
-              </PitchSection>
+              </PitchSection> */}
 
               {/* Financial Projections */}
               {/* <PitchSection className="items-start justify-start min-h-0">
