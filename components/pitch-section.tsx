@@ -25,7 +25,7 @@ export function PitchSection({ children, className, background = "light" }: Pitc
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6, ease: "easeOut" }}
       className={cn(
-        "min-h-screen flex flex-col justify-center items-center p-4 sm:p-6 md:p-8 lg:p-16",
+        "min-h-screen flex flex-col justify-center items-center p-4 sm:p-6 md:p-8 lg:p-16 mb-8 sm:mb-12",
         "safe-area-inset-bottom safe-area-inset-top",
         backgroundClasses[background],
         className,

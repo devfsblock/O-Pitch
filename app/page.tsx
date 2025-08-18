@@ -477,7 +477,7 @@ export default function Home() {
               </PitchSection>
 
               {/* Solution */}
-              <PitchSection>
+              <PitchSection className="mb-8 sm:mb-12">
                 <div className="backdrop-blur-xl bg-gradient-to-br from-green-500/10 to-blue-500/10 rounded-3xl p-8 border border-white/30 shadow-xl">
                   <div className="text-center mb-12">
                     <h2 className="font-heading font-bold text-4xl text-oanic-dark mb-6">The Solution</h2>
@@ -1372,7 +1372,7 @@ export default function Home() {
               </PitchSection>
 
               {/* Team */}
-              <PitchSection className="items-start justify-start min-h-0">
+              <PitchSection className="items-start justify-start min-h-0 mb-8 sm:mb-12">
                 <div className="backdrop-blur-xl bg-white/70 rounded-3xl p-8 border border-white/20 shadow-xl">
                   <div className="text-center mb-12">
                     <h2 className="font-bold text-4xl text-gray-900 mb-4 bg-gradient-to-r from-[#4F6BFE] to-[#7C3AED] bg-clip-text text-transparent">
