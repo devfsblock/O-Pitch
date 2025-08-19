@@ -1121,559 +1121,559 @@ export default function Home() {
 
               {/* Competitive Analysis */}
               <PitchSection>
-            <div className="mb-16">
-  <div className="text-center mb-12">
-    <h3 className="font-heading font-bold text-3xl text-gray-900 mb-4 bg-gradient-to-r from-[#4F6BFE] to-[#7C3AED] bg-clip-text text-transparent">
-      Competitive Analysis
-    </h3>
-    <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-      A comprehensive comparison showcasing OanicAI's unique edge in decentralization, tokenized incentives, and scalable freelance labeling—where others fall short.
-    </p>
-  </div>
+                <div className="mb-16">
+                  <div className="text-center mb-12">
+                    <h3 className="font-heading font-bold text-3xl text-gray-900 mb-4 bg-gradient-to-r from-[#4F6BFE] to-[#7C3AED] bg-clip-text text-transparent">
+                      Competitive Analysis
+                    </h3>
+                    <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+                      A comprehensive comparison showcasing OanicAI's unique edge in decentralization, tokenized incentives, and scalable freelance labeling—where others fall short.
+                    </p>
+                  </div>
 
-  {/* <CHANGE> Softened colors and added three new competitive differentiators */}
-  <div className="space-y-8">
-    {/* Freelance Data Labeling Ecosystem */}
-    <div className="backdrop-blur-lg bg-white/80 rounded-2xl p-6 border border-white/50 shadow-lg">
-      <div className="flex items-center gap-3 mb-6">
-        <div className="w-12 h-12 bg-gradient-to-br from-blue-400/80 to-purple-400/80 rounded-xl flex items-center justify-center">
-          <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
-          </svg>
-        </div>
-        <div>
-          <h4 className="font-heading font-bold text-xl text-gray-900">Freelance Data Labeling Ecosystem</h4>
-          <p className="text-sm text-gray-600">Global network of skilled data labelers</p>
-        </div>
-        <span className="ml-auto bg-blue-50 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">Market Differentiator</span>
-      </div>
-      
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-blue-600">OanicAI</span>
-            <span className="text-sm font-bold text-emerald-600">100%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-gradient-to-r from-blue-400/80 to-purple-400/80 h-3 rounded-full w-full"></div>
-          </div>
-          <p className="text-xs text-gray-600">Full decentralized workforce</p>
-        </div>
-        
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-gray-700">Kotwel</span>
-            <span className="text-sm font-bold text-emerald-600">85%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-emerald-400/70 h-3 rounded-full w-[85%]"></div>
-          </div>
-          <p className="text-xs text-gray-600">Crowdsourced labeling</p>
-        </div>
-        
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-gray-700">Labelbox</span>
-            <span className="text-sm font-bold text-amber-600">40%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-amber-400/70 h-3 rounded-full w-[40%]"></div>
-          </div>
-          <p className="text-xs text-gray-600">Limited contractor network</p>
-        </div>
-        
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-gray-700">Scale AI</span>
-            <span className="text-sm font-bold text-amber-600">35%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-amber-400/70 h-3 rounded-full w-[35%]"></div>
-          </div>
-          <p className="text-xs text-gray-600">Managed workforce</p>
-        </div>
-        
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-gray-700">Codatta</span>
-            <span className="text-sm font-bold text-amber-600">30%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-amber-400/70 h-3 rounded-full w-[30%]"></div>
-          </div>
-          <p className="text-xs text-gray-600">Limited freelance model</p>
-        </div>
-        
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-gray-700">Kaggle</span>
-            <span className="text-sm font-bold text-rose-600">0%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-rose-400/70 h-3 rounded-full w-0"></div>
-          </div>
-          <p className="text-xs text-gray-600">Competition-based only</p>
-        </div>
-      </div>
-    </div>
+                  {/* <CHANGE> Softened colors and added three new competitive differentiators */}
+                  <div className="space-y-8">
+                    {/* Freelance Data Labeling Ecosystem */}
+                    <div className="backdrop-blur-lg bg-white/80 rounded-2xl p-6 border border-white/50 shadow-lg">
+                      <div className="flex items-center gap-3 mb-6">
+                        <div className="w-12 h-12 bg-gradient-to-br from-blue-400/80 to-purple-400/80 rounded-xl flex items-center justify-center">
+                          <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                          </svg>
+                        </div>
+                        <div>
+                          <h4 className="font-heading font-bold text-xl text-gray-900">Freelance Data Labeling Ecosystem</h4>
+                          <p className="text-sm text-gray-600">Global network of skilled data labelers</p>
+                        </div>
+                        <span className="ml-auto bg-blue-50 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">Market Differentiator</span>
+                      </div>
 
-    {/* AI-Augmented Annotation Suite */}
-    <div className="backdrop-blur-lg bg-white/80 rounded-2xl p-6 border border-white/50 shadow-lg">
-      <div className="flex items-center gap-3 mb-6">
-        <div className="w-12 h-12 bg-gradient-to-br from-purple-400/80 to-pink-400/80 rounded-xl flex items-center justify-center">
-          <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
-          </svg>
-        </div>
-        <div>
-          <h4 className="font-heading font-bold text-xl text-gray-900">AI-Augmented Annotation Suite</h4>
-          <p className="text-sm text-gray-600">Smart automation for faster labeling</p>
-        </div>
-      </div>
-      
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-blue-600">OanicAI</span>
-            <span className="text-sm font-bold text-emerald-600">95%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-gradient-to-r from-blue-400/80 to-purple-400/80 h-3 rounded-full w-[95%]"></div>
-          </div>
-          <p className="text-xs text-gray-600">Advanced AI integration</p>
-        </div>
-        
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-gray-700">Labelbox</span>
-            <span className="text-sm font-bold text-emerald-600">90%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-emerald-400/70 h-3 rounded-full w-[90%]"></div>
-          </div>
-          <p className="text-xs text-gray-600">Comprehensive AI tools</p>
-        </div>
-        
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-gray-700">Scale AI</span>
-            <span className="text-sm font-bold text-emerald-600">88%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-emerald-400/70 h-3 rounded-full w-[88%]"></div>
-          </div>
-          <p className="text-xs text-gray-600">Strong AI capabilities</p>
-        </div>
-        
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-gray-700">Kotwel</span>
-            <span className="text-sm font-bold text-amber-600">45%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-amber-400/70 h-3 rounded-full w-[45%]"></div>
-          </div>
-          <p className="text-xs text-gray-600">Basic AI assistance</p>
-        </div>
-        
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-gray-700">Codatta</span>
-            <span className="text-sm font-bold text-amber-600">30%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-amber-400/70 h-3 rounded-full w-[30%]"></div>
-          </div>
-          <p className="text-xs text-gray-600">Limited AI features</p>
-        </div>
-        
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-gray-700">Kaggle</span>
-            <span className="text-sm font-bold text-rose-600">0%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-rose-400/70 h-3 rounded-full w-0"></div>
-          </div>
-          <p className="text-xs text-gray-600">No annotation tools</p>
-        </div>
-      </div>
-    </div>
+                      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-blue-600">OanicAI</span>
+                            <span className="text-sm font-bold text-emerald-600">100%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-gradient-to-r from-blue-400/80 to-purple-400/80 h-3 rounded-full w-full"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Full decentralized workforce</p>
+                        </div>
 
-    {/* Tokenized Incentive Ecosystem */}
-    <div className="backdrop-blur-lg bg-white/80 rounded-2xl p-6 border border-white/50 shadow-lg">
-      <div className="flex items-center gap-3 mb-6">
-        <div className="w-12 h-12 bg-gradient-to-br from-amber-400/80 to-orange-400/80 rounded-xl flex items-center justify-center">
-          <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-          </svg>
-        </div>
-        <div>
-          <h4 className="font-heading font-bold text-xl text-gray-900">Tokenized Incentive Ecosystem</h4>
-          <p className="text-sm text-gray-600">Blockchain-powered reward system</p>
-        </div>
-        <span className="ml-auto bg-blue-50 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">Market Differentiator</span>
-      </div>
-      
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-blue-600">OanicAI</span>
-            <span className="text-sm font-bold text-emerald-600">100%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-gradient-to-r from-blue-400/80 to-purple-400/80 h-3 rounded-full w-full"></div>
-          </div>
-          <p className="text-xs text-gray-600">Full blockchain integration</p>
-        </div>
-        
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-gray-700">Labelbox</span>
-            <span className="text-sm font-bold text-rose-600">0%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-rose-400/70 h-3 rounded-full w-0"></div>
-          </div>
-          <p className="text-xs text-gray-600">Traditional payment only</p>
-        </div>
-        
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-gray-700">Scale AI</span>
-            <span className="text-sm font-bold text-rose-600">0%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-rose-400/70 h-3 rounded-full w-0"></div>
-          </div>
-          <p className="text-xs text-gray-600">No tokenization</p>
-        </div>
-        
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-gray-700">Kotwel</span>
-            <span className="text-sm font-bold text-rose-600">0%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-rose-400/70 h-3 rounded-full w-0"></div>
-          </div>
-          <p className="text-xs text-gray-600">Fiat payments only</p>
-        </div>
-        
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-gray-700">Codatta</span>
-            <span className="text-sm font-bold text-rose-600">0%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-rose-400/70 h-3 rounded-full w-0"></div>
-          </div>
-          <p className="text-xs text-gray-600">No blockchain features</p>
-        </div>
-        
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-gray-700">Kaggle</span>
-            <span className="text-sm font-bold text-rose-600">0%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-rose-400/70 h-3 rounded-full w-0"></div>
-          </div>
-          <p className="text-xs text-gray-600">Prize-based competitions</p>
-        </div>
-      </div>
-    </div>
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-gray-700">Kotwel</span>
+                            <span className="text-sm font-bold text-emerald-600">85%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-emerald-400/70 h-3 rounded-full w-[85%]"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Crowdsourced labeling</p>
+                        </div>
 
-    {/* Learn-to-Earn Certification */}
-    <div className="backdrop-blur-lg bg-white/80 rounded-2xl p-6 border border-white/50 shadow-lg">
-      <div className="flex items-center gap-3 mb-6">
-        <div className="w-12 h-12 bg-gradient-to-br from-emerald-400/80 to-teal-400/80 rounded-xl flex items-center justify-center">
-          <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
-          </svg>
-        </div>
-        <div>
-          <h4 className="font-heading font-bold text-xl text-gray-900">Learn-to-Earn Certification Pathway</h4>
-          <p className="text-sm text-gray-600">Skill development with rewards</p>
-        </div>
-        <span className="ml-auto bg-blue-50 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">Market Differentiator</span>
-      </div>
-      
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-blue-600">OanicAI</span>
-            <span className="text-sm font-bold text-emerald-600">100%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-gradient-to-r from-blue-400/80 to-purple-400/80 h-3 rounded-full w-full"></div>
-          </div>
-          <p className="text-xs text-gray-600">Comprehensive certification program</p>
-        </div>
-        
-        {[
-          { name: 'Labelbox', score: 0 },
-          { name: 'Scale AI', score: 0 },
-          { name: 'Kotwel', score: 0 },
-          { name: 'Codatta', score: 0 },
-          { name: 'Kaggle', score: 0 }
-        ].map((competitor) => (
-          <div key={competitor.name} className="space-y-2">
-            <div className="flex items-center justify-between">
-              <span className="font-semibold text-gray-700">{competitor.name}</span>
-              <span className="text-sm font-bold text-rose-600">{competitor.score}%</span>
-            </div>
-            <div className="w-full bg-gray-100 rounded-full h-3">
-              <div className="bg-rose-400/70 h-3 rounded-full w-0"></div>
-            </div>
-            <p className="text-xs text-gray-600">No certification program</p>
-          </div>
-        ))}
-      </div>
-    </div>
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-gray-700">Labelbox</span>
+                            <span className="text-sm font-bold text-amber-600">40%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-amber-400/70 h-3 rounded-full w-[40%]"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Limited contractor network</p>
+                        </div>
 
-    {/* <CHANGE> Added Real-time Quality Assurance feature */}
-    {/* Real-time Quality Assurance */}
-    <div className="backdrop-blur-lg bg-white/80 rounded-2xl p-6 border border-white/50 shadow-lg">
-      <div className="flex items-center gap-3 mb-6">
-        <div className="w-12 h-12 bg-gradient-to-br from-indigo-400/80 to-blue-400/80 rounded-xl flex items-center justify-center">
-          <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
-          </svg>
-        </div>
-        <div>
-          <h4 className="font-heading font-bold text-xl text-gray-900">Real-time Quality Assurance</h4>
-          <p className="text-sm text-gray-600">Live monitoring and instant feedback</p>
-        </div>
-        <span className="ml-auto bg-blue-50 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">Market Differentiator</span>
-      </div>
-      
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-blue-600">OanicAI</span>
-            <span className="text-sm font-bold text-emerald-600">100%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-gradient-to-r from-blue-400/80 to-purple-400/80 h-3 rounded-full w-full"></div>
-          </div>
-          <p className="text-xs text-gray-600">Live quality monitoring</p>
-        </div>
-        
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-gray-700">Labelbox</span>
-            <span className="text-sm font-bold text-amber-600">60%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-amber-400/70 h-3 rounded-full w-[60%]"></div>
-          </div>
-          <p className="text-xs text-gray-600">Batch quality checks</p>
-        </div>
-        
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-gray-700">Scale AI</span>
-            <span className="text-sm font-bold text-amber-600">55%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-amber-400/70 h-3 rounded-full w-[55%]"></div>
-          </div>
-          <p className="text-xs text-gray-600">Post-completion review</p>
-        </div>
-        
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-gray-700">Kotwel</span>
-            <span className="text-sm font-bold text-amber-600">45%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-amber-400/70 h-3 rounded-full w-[45%]"></div>
-          </div>
-          <p className="text-xs text-gray-600">Basic quality control</p>
-        </div>
-        
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-gray-700">Codatta</span>
-            <span className="text-sm font-bold text-amber-600">25%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-amber-400/70 h-3 rounded-full w-[25%]"></div>
-          </div>
-          <p className="text-xs text-gray-600">Manual verification</p>
-        </div>
-        
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-gray-700">Kaggle</span>
-            <span className="text-sm font-bold text-rose-600">0%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-rose-400/70 h-3 rounded-full w-0"></div>
-          </div>
-          <p className="text-xs text-gray-600">No quality assurance</p>
-        </div>
-      </div>
-    </div>
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-gray-700">Scale AI</span>
+                            <span className="text-sm font-bold text-amber-600">35%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-amber-400/70 h-3 rounded-full w-[35%]"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Managed workforce</p>
+                        </div>
 
-    {/* <CHANGE> Added Cross-platform Data Integration feature */}
-    {/* Cross-platform Data Integration */}
-    <div className="backdrop-blur-lg bg-white/80 rounded-2xl p-6 border border-white/50 shadow-lg">
-      <div className="flex items-center gap-3 mb-6">
-        <div className="w-12 h-12 bg-gradient-to-br from-cyan-400/80 to-teal-400/80 rounded-xl flex items-center justify-center">
-          <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.367 2.684 3 3 0 00-5.367-2.684z" />
-          </svg>
-        </div>
-        <div>
-          <h4 className="font-heading font-bold text-xl text-gray-900">Cross-platform Data Integration</h4>
-          <p className="text-sm text-gray-600">Seamless data flow across systems</p>
-        </div>
-        <span className="ml-auto bg-blue-50 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">Market Differentiator</span>
-      </div>
-      
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-blue-600">OanicAI</span>
-            <span className="text-sm font-bold text-emerald-600">100%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-gradient-to-r from-blue-400/80 to-purple-400/80 h-3 rounded-full w-full"></div>
-          </div>
-          <p className="text-xs text-gray-600">Universal API integration</p>
-        </div>
-        
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-gray-700">Scale AI</span>
-            <span className="text-sm font-bold text-emerald-600">80%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-emerald-400/70 h-3 rounded-full w-[80%]"></div>
-          </div>
-          <p className="text-xs text-gray-600">Good API support</p>
-        </div>
-        
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-gray-700">Labelbox</span>
-            <span className="text-sm font-bold text-emerald-600">75%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-emerald-400/70 h-3 rounded-full w-[75%]"></div>
-          </div>
-          <p className="text-xs text-gray-600">Standard integrations</p>
-        </div>
-        
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-gray-700">Kotwel</span>
-            <span className="text-sm font-bold text-amber-600">40%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-amber-400/70 h-3 rounded-full w-[40%]"></div>
-          </div>
-          <p className="text-xs text-gray-600">Limited integrations</p>
-        </div>
-        
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-gray-700">Codatta</span>
-            <span className="text-sm font-bold text-amber-600">35%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-amber-400/70 h-3 rounded-full w-[35%]"></div>
-          </div>
-          <p className="text-xs text-gray-600">Basic data export</p>
-        </div>
-        
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-gray-700">Kaggle</span>
-            <span className="text-sm font-bold text-amber-600">30%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-amber-400/70 h-3 rounded-full w-[30%]"></div>
-          </div>
-          <p className="text-xs text-gray-600">Dataset downloads only</p>
-        </div>
-      </div>
-    </div>
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-gray-700">Codatta</span>
+                            <span className="text-sm font-bold text-amber-600">30%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-amber-400/70 h-3 rounded-full w-[30%]"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Limited freelance model</p>
+                        </div>
 
-    {/* <CHANGE> Added Community Governance Model feature */}
-    {/* Community Governance Model */}
-    <div className="backdrop-blur-lg bg-white/80 rounded-2xl p-6 border border-white/50 shadow-lg">
-      <div className="flex items-center gap-3 mb-6">
-        <div className="w-12 h-12 bg-gradient-to-br from-violet-400/80 to-purple-400/80 rounded-xl flex items-center justify-center">
-          <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
-          </svg>
-        </div>
-        <div>
-          <h4 className="font-heading font-bold text-xl text-gray-900">Community Governance Model</h4>
-          <p className="text-sm text-gray-600">Democratic decision-making process</p>
-        </div>
-        <span className="ml-auto bg-blue-50 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">Market Differentiator</span>
-      </div>
-      
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        <div className="space-y-2">
-          <div className="flex items-center justify-between">
-            <span className="font-semibold text-blue-600">OanicAI</span>
-            <span className="text-sm font-bold text-emerald-600">100%</span>
-          </div>
-          <div className="w-full bg-gray-100 rounded-full h-3">
-            <div className="bg-gradient-to-r from-blue-400/80 to-purple-400/80 h-3 rounded-full w-full"></div>
-          </div>
-          <p className="text-xs text-gray-600">Full DAO governance</p>
-        </div>
-        
-        {[
-          { name: 'Labelbox', score: 0, desc: 'Corporate governance' },
-          { name: 'Scale AI', score: 0, desc: 'Centralized control' },
-          { name: 'Kotwel', score: 0, desc: 'Traditional management' },
-          { name: 'Codatta', score: 0, desc: 'Company-led decisions' },
-          { name: 'Kaggle', score: 0, desc: 'Platform-controlled' }
-        ].map((competitor) => (
-          <div key={competitor.name} className="space-y-2">
-            <div className="flex items-center justify-between">
-              <span className="font-semibold text-gray-700">{competitor.name}</span>
-              <span className="text-sm font-bold text-rose-600">{competitor.score}%</span>
-            </div>
-            <div className="w-full bg-gray-100 rounded-full h-3">
-              <div className="bg-rose-400/70 h-3 rounded-full w-0"></div>
-            </div>
-            <p className="text-xs text-gray-600">{competitor.desc}</p>
-          </div>
-        ))}
-      </div>
-    </div>
-  </div>
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-gray-700">Kaggle</span>
+                            <span className="text-sm font-bold text-rose-600">0%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-rose-400/70 h-3 rounded-full w-0"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Competition-based only</p>
+                        </div>
+                      </div>
+                    </div>
 
-  {/* <CHANGE> Updated summary stats to reflect new features */}
-  {/* Summary Stats */}
-  <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-    <div className="text-center p-6 backdrop-blur-lg bg-gradient-to-br from-blue-50 to-purple-50 rounded-2xl border border-blue-100">
-      <div className="text-3xl font-bold text-blue-600 mb-2">7</div>
-      <div className="text-sm text-gray-600">Unique Market Differentiators</div>
-    </div>
-    <div className="text-center p-6 backdrop-blur-lg bg-white/80 rounded-2xl border border-white/50">
-      <div className="text-3xl font-bold text-emerald-600 mb-2">98%</div>
-      <div className="text-sm text-gray-600">Average Feature Coverage</div>
-    </div>
-    <div className="text-center p-6 backdrop-blur-lg bg-white/80 rounded-2xl border border-white/50">
-      <div className="text-3xl font-bold text-amber-600 mb-2">6</div>
-      <div className="text-sm text-gray-600">Competitors Analyzed</div>
-    </div>
-    <div className="text-center p-6 backdrop-blur-lg bg-white/80 rounded-2xl border border-white/50">
-      <div className="text-3xl font-bold text-purple-600 mb-2">100%</div>
-      <div className="text-sm text-gray-600">Blockchain Integration</div>
-    </div>
-  </div>
-</div>
-              </PitchSection> 
+                    {/* AI-Augmented Annotation Suite */}
+                    <div className="backdrop-blur-lg bg-white/80 rounded-2xl p-6 border border-white/50 shadow-lg">
+                      <div className="flex items-center gap-3 mb-6">
+                        <div className="w-12 h-12 bg-gradient-to-br from-purple-400/80 to-pink-400/80 rounded-xl flex items-center justify-center">
+                          <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                          </svg>
+                        </div>
+                        <div>
+                          <h4 className="font-heading font-bold text-xl text-gray-900">AI-Augmented Annotation Suite</h4>
+                          <p className="text-sm text-gray-600">Smart automation for faster labeling</p>
+                        </div>
+                      </div>
+
+                      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-blue-600">OanicAI</span>
+                            <span className="text-sm font-bold text-emerald-600">95%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-gradient-to-r from-blue-400/80 to-purple-400/80 h-3 rounded-full w-[95%]"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Advanced AI integration</p>
+                        </div>
+
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-gray-700">Labelbox</span>
+                            <span className="text-sm font-bold text-emerald-600">90%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-emerald-400/70 h-3 rounded-full w-[90%]"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Comprehensive AI tools</p>
+                        </div>
+
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-gray-700">Scale AI</span>
+                            <span className="text-sm font-bold text-emerald-600">88%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-emerald-400/70 h-3 rounded-full w-[88%]"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Strong AI capabilities</p>
+                        </div>
+
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-gray-700">Kotwel</span>
+                            <span className="text-sm font-bold text-amber-600">45%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-amber-400/70 h-3 rounded-full w-[45%]"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Basic AI assistance</p>
+                        </div>
+
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-gray-700">Codatta</span>
+                            <span className="text-sm font-bold text-amber-600">30%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-amber-400/70 h-3 rounded-full w-[30%]"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Limited AI features</p>
+                        </div>
+
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-gray-700">Kaggle</span>
+                            <span className="text-sm font-bold text-rose-600">0%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-rose-400/70 h-3 rounded-full w-0"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">No annotation tools</p>
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* Tokenized Incentive Ecosystem */}
+                    <div className="backdrop-blur-lg bg-white/80 rounded-2xl p-6 border border-white/50 shadow-lg">
+                      <div className="flex items-center gap-3 mb-6">
+                        <div className="w-12 h-12 bg-gradient-to-br from-amber-400/80 to-orange-400/80 rounded-xl flex items-center justify-center">
+                          <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                          </svg>
+                        </div>
+                        <div>
+                          <h4 className="font-heading font-bold text-xl text-gray-900">Tokenized Incentive Ecosystem</h4>
+                          <p className="text-sm text-gray-600">Blockchain-powered reward system</p>
+                        </div>
+                        <span className="ml-auto bg-blue-50 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">Market Differentiator</span>
+                      </div>
+
+                      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-blue-600">OanicAI</span>
+                            <span className="text-sm font-bold text-emerald-600">100%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-gradient-to-r from-blue-400/80 to-purple-400/80 h-3 rounded-full w-full"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Full blockchain integration</p>
+                        </div>
+
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-gray-700">Labelbox</span>
+                            <span className="text-sm font-bold text-rose-600">0%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-rose-400/70 h-3 rounded-full w-0"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Traditional payment only</p>
+                        </div>
+
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-gray-700">Scale AI</span>
+                            <span className="text-sm font-bold text-rose-600">0%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-rose-400/70 h-3 rounded-full w-0"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">No tokenization</p>
+                        </div>
+
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-gray-700">Kotwel</span>
+                            <span className="text-sm font-bold text-rose-600">0%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-rose-400/70 h-3 rounded-full w-0"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Fiat payments only</p>
+                        </div>
+
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-gray-700">Codatta</span>
+                            <span className="text-sm font-bold text-rose-600">0%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-rose-400/70 h-3 rounded-full w-0"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">No blockchain features</p>
+                        </div>
+
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-gray-700">Kaggle</span>
+                            <span className="text-sm font-bold text-rose-600">0%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-rose-400/70 h-3 rounded-full w-0"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Prize-based competitions</p>
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* Learn-to-Earn Certification */}
+                    <div className="backdrop-blur-lg bg-white/80 rounded-2xl p-6 border border-white/50 shadow-lg">
+                      <div className="flex items-center gap-3 mb-6">
+                        <div className="w-12 h-12 bg-gradient-to-br from-emerald-400/80 to-teal-400/80 rounded-xl flex items-center justify-center">
+                          <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                          </svg>
+                        </div>
+                        <div>
+                          <h4 className="font-heading font-bold text-xl text-gray-900">Learn-to-Earn Certification Pathway</h4>
+                          <p className="text-sm text-gray-600">Skill development with rewards</p>
+                        </div>
+                        <span className="ml-auto bg-blue-50 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">Market Differentiator</span>
+                      </div>
+
+                      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-blue-600">OanicAI</span>
+                            <span className="text-sm font-bold text-emerald-600">100%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-gradient-to-r from-blue-400/80 to-purple-400/80 h-3 rounded-full w-full"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Comprehensive certification program</p>
+                        </div>
+
+                        {[
+                          { name: 'Labelbox', score: 0 },
+                          { name: 'Scale AI', score: 0 },
+                          { name: 'Kotwel', score: 0 },
+                          { name: 'Codatta', score: 0 },
+                          { name: 'Kaggle', score: 0 }
+                        ].map((competitor) => (
+                          <div key={competitor.name} className="space-y-2">
+                            <div className="flex items-center justify-between">
+                              <span className="font-semibold text-gray-700">{competitor.name}</span>
+                              <span className="text-sm font-bold text-rose-600">{competitor.score}%</span>
+                            </div>
+                            <div className="w-full bg-gray-100 rounded-full h-3">
+                              <div className="bg-rose-400/70 h-3 rounded-full w-0"></div>
+                            </div>
+                            <p className="text-xs text-gray-600">No certification program</p>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+
+                    {/* <CHANGE> Added Real-time Quality Assurance feature */}
+                    {/* Real-time Quality Assurance */}
+                    <div className="backdrop-blur-lg bg-white/80 rounded-2xl p-6 border border-white/50 shadow-lg">
+                      <div className="flex items-center gap-3 mb-6">
+                        <div className="w-12 h-12 bg-gradient-to-br from-indigo-400/80 to-blue-400/80 rounded-xl flex items-center justify-center">
+                          <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+                          </svg>
+                        </div>
+                        <div>
+                          <h4 className="font-heading font-bold text-xl text-gray-900">Real-time Quality Assurance</h4>
+                          <p className="text-sm text-gray-600">Live monitoring and instant feedback</p>
+                        </div>
+                        <span className="ml-auto bg-blue-50 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">Market Differentiator</span>
+                      </div>
+
+                      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-blue-600">OanicAI</span>
+                            <span className="text-sm font-bold text-emerald-600">100%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-gradient-to-r from-blue-400/80 to-purple-400/80 h-3 rounded-full w-full"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Live quality monitoring</p>
+                        </div>
+
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-gray-700">Labelbox</span>
+                            <span className="text-sm font-bold text-amber-600">60%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-amber-400/70 h-3 rounded-full w-[60%]"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Batch quality checks</p>
+                        </div>
+
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-gray-700">Scale AI</span>
+                            <span className="text-sm font-bold text-amber-600">55%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-amber-400/70 h-3 rounded-full w-[55%]"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Post-completion review</p>
+                        </div>
+
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-gray-700">Kotwel</span>
+                            <span className="text-sm font-bold text-amber-600">45%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-amber-400/70 h-3 rounded-full w-[45%]"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Basic quality control</p>
+                        </div>
+
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-gray-700">Codatta</span>
+                            <span className="text-sm font-bold text-amber-600">25%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-amber-400/70 h-3 rounded-full w-[25%]"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Manual verification</p>
+                        </div>
+
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-gray-700">Kaggle</span>
+                            <span className="text-sm font-bold text-rose-600">0%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-rose-400/70 h-3 rounded-full w-0"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">No quality assurance</p>
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* <CHANGE> Added Cross-platform Data Integration feature */}
+                    {/* Cross-platform Data Integration */}
+                    <div className="backdrop-blur-lg bg-white/80 rounded-2xl p-6 border border-white/50 shadow-lg">
+                      <div className="flex items-center gap-3 mb-6">
+                        <div className="w-12 h-12 bg-gradient-to-br from-cyan-400/80 to-teal-400/80 rounded-xl flex items-center justify-center">
+                          <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.367 2.684 3 3 0 00-5.367-2.684z" />
+                          </svg>
+                        </div>
+                        <div>
+                          <h4 className="font-heading font-bold text-xl text-gray-900">Cross-platform Data Integration</h4>
+                          <p className="text-sm text-gray-600">Seamless data flow across systems</p>
+                        </div>
+                        <span className="ml-auto bg-blue-50 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">Market Differentiator</span>
+                      </div>
+
+                      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-blue-600">OanicAI</span>
+                            <span className="text-sm font-bold text-emerald-600">100%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-gradient-to-r from-blue-400/80 to-purple-400/80 h-3 rounded-full w-full"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Universal API integration</p>
+                        </div>
+
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-gray-700">Scale AI</span>
+                            <span className="text-sm font-bold text-emerald-600">80%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-emerald-400/70 h-3 rounded-full w-[80%]"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Good API support</p>
+                        </div>
+
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-gray-700">Labelbox</span>
+                            <span className="text-sm font-bold text-emerald-600">75%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-emerald-400/70 h-3 rounded-full w-[75%]"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Standard integrations</p>
+                        </div>
+
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-gray-700">Kotwel</span>
+                            <span className="text-sm font-bold text-amber-600">40%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-amber-400/70 h-3 rounded-full w-[40%]"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Limited integrations</p>
+                        </div>
+
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-gray-700">Codatta</span>
+                            <span className="text-sm font-bold text-amber-600">35%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-amber-400/70 h-3 rounded-full w-[35%]"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Basic data export</p>
+                        </div>
+
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-gray-700">Kaggle</span>
+                            <span className="text-sm font-bold text-amber-600">30%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-amber-400/70 h-3 rounded-full w-[30%]"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Dataset downloads only</p>
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* <CHANGE> Added Community Governance Model feature */}
+                    {/* Community Governance Model */}
+                    <div className="backdrop-blur-lg bg-white/80 rounded-2xl p-6 border border-white/50 shadow-lg">
+                      <div className="flex items-center gap-3 mb-6">
+                        <div className="w-12 h-12 bg-gradient-to-br from-violet-400/80 to-purple-400/80 rounded-xl flex items-center justify-center">
+                          <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                          </svg>
+                        </div>
+                        <div>
+                          <h4 className="font-heading font-bold text-xl text-gray-900">Community Governance Model</h4>
+                          <p className="text-sm text-gray-600">Democratic decision-making process</p>
+                        </div>
+                        <span className="ml-auto bg-blue-50 text-blue-600 px-3 py-1 rounded-full text-sm font-semibold">Market Differentiator</span>
+                      </div>
+
+                      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="font-semibold text-blue-600">OanicAI</span>
+                            <span className="text-sm font-bold text-emerald-600">100%</span>
+                          </div>
+                          <div className="w-full bg-gray-100 rounded-full h-3">
+                            <div className="bg-gradient-to-r from-blue-400/80 to-purple-400/80 h-3 rounded-full w-full"></div>
+                          </div>
+                          <p className="text-xs text-gray-600">Full DAO governance</p>
+                        </div>
+
+                        {[
+                          { name: 'Labelbox', score: 0, desc: 'Corporate governance' },
+                          { name: 'Scale AI', score: 0, desc: 'Centralized control' },
+                          { name: 'Kotwel', score: 0, desc: 'Traditional management' },
+                          { name: 'Codatta', score: 0, desc: 'Company-led decisions' },
+                          { name: 'Kaggle', score: 0, desc: 'Platform-controlled' }
+                        ].map((competitor) => (
+                          <div key={competitor.name} className="space-y-2">
+                            <div className="flex items-center justify-between">
+                              <span className="font-semibold text-gray-700">{competitor.name}</span>
+                              <span className="text-sm font-bold text-rose-600">{competitor.score}%</span>
+                            </div>
+                            <div className="w-full bg-gray-100 rounded-full h-3">
+                              <div className="bg-rose-400/70 h-3 rounded-full w-0"></div>
+                            </div>
+                            <p className="text-xs text-gray-600">{competitor.desc}</p>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* <CHANGE> Updated summary stats to reflect new features */}
+                  {/* Summary Stats */}
+                  <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+                    <div className="text-center p-6 backdrop-blur-lg bg-gradient-to-br from-blue-50 to-purple-50 rounded-2xl border border-blue-100">
+                      <div className="text-3xl font-bold text-blue-600 mb-2">7</div>
+                      <div className="text-sm text-gray-600">Unique Market Differentiators</div>
+                    </div>
+                    <div className="text-center p-6 backdrop-blur-lg bg-white/80 rounded-2xl border border-white/50">
+                      <div className="text-3xl font-bold text-emerald-600 mb-2">98%</div>
+                      <div className="text-sm text-gray-600">Average Feature Coverage</div>
+                    </div>
+                    <div className="text-center p-6 backdrop-blur-lg bg-white/80 rounded-2xl border border-white/50">
+                      <div className="text-3xl font-bold text-amber-600 mb-2">6</div>
+                      <div className="text-sm text-gray-600">Competitors Analyzed</div>
+                    </div>
+                    <div className="text-center p-6 backdrop-blur-lg bg-white/80 rounded-2xl border border-white/50">
+                      <div className="text-3xl font-bold text-purple-600 mb-2">100%</div>
+                      <div className="text-sm text-gray-600">Blockchain Integration</div>
+                    </div>
+                  </div>
+                </div>
+              </PitchSection>
 
               {/* Financial Projections */}
               {/* <PitchSection className="items-start justify-start min-h-0">
@@ -1754,14 +1754,14 @@ export default function Home() {
 
               {/* Roadmap */}
               <PitchSection>
-                  <div className="backdrop-blur-xl bg-gradient-to-br from-blue-50/80 to-cyan-50/80 rounded-3xl p-8 border border-white/30 shadow-xl">
+                <div className="backdrop-blur-xl bg-gradient-to-br from-blue-50/80 to-cyan-50/80 rounded-3xl p-8 border border-white/30 shadow-xl">
                   <div className="text-center mb-2">
                     <h2 className="font-heading font-bold text-4xl text-gray-900 mb-4 bg-gradient-to-r from-[#4F6BFE] to-[#7C3AED] bg-clip-text text-transparent">
                       Go to Market Strategy
                     </h2>
                   </div>
 
-                  <div className="mb-16">
+                  {/* <div className="mb-16">
                     <div className="text-center mb-8">
                       <p className="text-lg text-gray-600">
                         Our team's successful project portfolio demonstrates execution excellence
@@ -1802,15 +1802,13 @@ export default function Home() {
                         </div>
                       ))}
                     </div>
-                  </div>
+                  </div> */}
 
                   <div>
                     <div className="text-center mb-12">
-                      <h3 className="font-heading font-bold text-3xl text-gray-900 mb-4 bg-gradient-to-r from-[#4F6BFE] to-[#7C3AED] bg-clip-text text-transparent">
-                        Strategic Roadmap 2025-2026
-                      </h3>
+                      
                       <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-                        Accelerated growth through strategic milestones and market expansion
+                        Strategic Roadmap 2025-2026
                       </p>
                     </div>
 
@@ -1871,7 +1869,7 @@ export default function Home() {
                                   <span className="px-3 py-1 bg-gradient-to-r from-[#4F6BFE] to-[#7C3AED] text-white text-sm font-semibold rounded-full">
                                     {item.phase}
                                   </span>
-                                 
+
                                 </div>
                                 <h4 className="font-heading font-bold text-xl text-gray-900 mb-2">
                                   {item.title.substring(2)}
