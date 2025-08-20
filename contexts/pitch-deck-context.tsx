@@ -21,7 +21,7 @@ const sectionTitles = [
   "Market Opportunity",
   "Business Model",
   "Competitive Analysis",
-  "Go-to-Market Strategy",
+  // "Go-to-Market Strategy",
   // "Founders",
   "Next Steps"
 

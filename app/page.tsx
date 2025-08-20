@@ -1753,7 +1753,7 @@ export default function Home() {
               </PitchSection> */}
 
               {/* Roadmap */}
-              <PitchSection>
+              {/* <PitchSection>
                 <div className="backdrop-blur-xl bg-gradient-to-br from-blue-50/80 to-cyan-50/80 rounded-3xl p-8 border border-white/30 shadow-xl">
                   <div className="text-center mb-2">
                     <h2 className="font-heading font-bold text-4xl text-gray-900 mb-4 bg-gradient-to-r from-[#4F6BFE] to-[#7C3AED] bg-clip-text text-transparent">
@@ -1761,7 +1761,7 @@ export default function Home() {
                     </h2>
                   </div>
 
-                  {/* <div className="mb-16">
+                  <div className="mb-16">
                     <div className="text-center mb-8">
                       <p className="text-lg text-gray-600">
                         Our team's successful project portfolio demonstrates execution excellence
@@ -1802,7 +1802,7 @@ export default function Home() {
                         </div>
                       ))}
                     </div>
-                  </div> */}
+                  </div>
 
                   <div>
                     <div className="text-center mb-12">
@@ -1812,7 +1812,6 @@ export default function Home() {
                       </p>
                     </div>
 
-                    {/* Interactive Timeline */}
                     <div className="relative mb-12">
                       <div className="absolute left-1/2 transform -translate-x-1/2 w-1 h-full bg-gradient-to-b from-[#4F6BFE] to-[#7C3AED] rounded-full"></div>
 
@@ -1857,10 +1856,8 @@ export default function Home() {
                           key={index}
                           className={`relative flex items-center mb-16 ${item.position === "right" ? "flex-row-reverse" : ""}`}
                         >
-                          {/* Timeline Node */}
                           <div className="absolute left-1/2 transform -translate-x-1/2 w-6 h-6 bg-gradient-to-r from-[#4F6BFE] to-[#7C3AED] rounded-full border-4 border-white shadow-lg z-10"></div>
 
-                          {/* Content Card */}
                           <div className={`w-5/12 ${item.position === "right" ? "ml-auto" : "mr-auto"}`}>
                             <div className="group backdrop-blur-lg bg-white/80 rounded-2xl p-6 border border-white/50 shadow-lg hover:shadow-2xl transition-all duration-500 hover:scale-105 cursor-pointer">
                               <div className="absolute inset-0 bg-gradient-to-br from-[#4F6BFE]/5 to-[#7C3AED]/5 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
@@ -1884,7 +1881,7 @@ export default function Home() {
                     </div>
                   </div>
                 </div>
-              </PitchSection>
+              </PitchSection> */}
 
               {/* Team */}
               {/* <PitchSection className="items-start justify-start min-h-0 mb-8 sm:mb-12">
