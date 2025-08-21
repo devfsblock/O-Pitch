@@ -101,10 +101,10 @@ export default function Home() {
                         <Shield className="h-6 w-6 text-oanic-primary" />
                       </div>
                       <h3 className="font-heading font-semibold text-xl text-oanic-dark mb-3">
-                        BNB Greenfield Powered
+                        Web3 Data Layer
                       </h3>
                       <p className="text-oanic-gray text-sm leading-relaxed">
-                        Decentralized storage, full control, 70% cheaper.
+                        Decentralized storage, full control, and 70% cheaper.
                       </p>
                     </div>
                     <div className="backdrop-blur-lg bg-white/60 rounded-2xl p-4 sm:p-6 border border-white/30 shadow-lg hover:shadow-xl transition-all hover:bg-white/70">
@@ -1131,7 +1131,7 @@ export default function Home() {
                     </p>
                   </div>
 
-                  {/* <CHANGE> Softened colors and added three new competitive differentiators */}
+
                   <div className="space-y-8">
                     {/* Freelance Data Labeling Ecosystem */}
                     <div className="backdrop-blur-lg bg-white/80 rounded-2xl p-6 border border-white/50 shadow-lg">
@@ -1363,12 +1363,12 @@ export default function Home() {
                         <div className="space-y-2">
                           <div className="flex items-center justify-between">
                             <span className="font-semibold text-gray-700">Codatta</span>
-                            <span className="text-sm font-bold text-rose-600">0%</span>
+                            <span className="text-sm font-bold text-amber-600">30%</span>
                           </div>
                           <div className="w-full bg-gray-100 rounded-full h-3">
-                            <div className="bg-rose-400/70 h-3 rounded-full w-0"></div>
+                            <div className="bg-amber-400/70 h-3 rounded-full w-[30%]"></div>
                           </div>
-                          <p className="text-xs text-gray-600">No blockchain features</p>
+                          <p className="text-xs text-gray-600">Limited Incentives</p>
                         </div>
 
                         <div className="space-y-2">
