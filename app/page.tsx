@@ -2052,7 +2052,7 @@ export default function Home() {
                         us to transform the future of AI development.
                       </p>
                       <a
-                        href="mailto:info@authornate.com?subject=Investment Inquiry - OanicAI"
+                        href="mailto:info@oanicai.com?subject=Investment Inquiry - OanicAI"
                         className="inline-flex items-center justify-center px-6 py-3 bg-[#4F6BFE]/80 text-white font-semibold rounded-xl hover:bg-[#4F6BFE] transition-all duration-300"
                       >
                         <span>Contact Investment Team</span>
@@ -2067,7 +2067,7 @@ export default function Home() {
                         future together.
                       </p>
                       <a
-                        href="mailto:info@authornate.com?subject=Partnership Inquiry - OanicAI"
+                        href="mailto:info@oanicai.com?subject=Partnership Inquiry - OanicAI"
                         className="inline-flex items-center justify-center px-6 py-3 bg-gray-600/80 text-white font-semibold rounded-xl hover:bg-gray-600 transition-all duration-300"
                       >
                         <span>Explore Partnership</span>
@@ -2130,10 +2130,10 @@ export default function Home() {
                         <Mail className="w-5 h-5" />
                         <span>General Inquiries:</span>
                         <a
-                          href="mailto:info@authornate.com"
+                          href="mailto:info@oanicai.com"
                           className="text-oanic-primary hover:text-blue-600 transition-colors font-semibold"
                         >
-                          info@authornate.com
+                          info@oanicai.com
                         </a>
                       </div>
                     </div>
